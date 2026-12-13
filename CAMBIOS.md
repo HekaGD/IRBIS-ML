@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 15 — Distribuciones multivariadas, esperanza y covarianza
+
+- Teoría ilustrada: 23 apartados, 16 ejemplos resueltos, seis laboratorios, diez ejercicios y evaluación sobre 20.
+- Ocho figuras originales exportadas desde el laboratorio y enlazadas directamente en teoría; explorador gaussiano HTML autónomo para abrir localmente.
+- Actualización puntual de navegación y progreso con respaldo externo; clases 01–14 preservadas.
+- No implica aprobación. Compilación HTML y publicación pendientes.
+
 ## Clase 14 — Variables aleatorias y distribuciones de probabilidad
 
 - Teoría extendida: 22 apartados, 16 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.
