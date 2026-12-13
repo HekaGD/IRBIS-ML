@@ -537,6 +537,19 @@ project:
         title: Evaluación
       - file: modulos/deep-learning/clase-40/referencias.md
         title: Referencias
+    - file: modulos/deep-learning/clase-41/teoria.md
+      title: "Clase 41 · Redes residuales (ResNet) y redes neuronales de grafos (GNN)"
+      children:
+      - file: modulos/deep-learning/clase-41/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/deep-learning/clase-41/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/deep-learning/clase-41/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/deep-learning/clase-41/evaluacion.md
+        title: Evaluación
+      - file: modulos/deep-learning/clase-41/referencias.md
+        title: Referencias
   - file: modulos/ia-avanzada/index.md
     title: IV. IA avanzada y generativa
   - file: modulos/scientific-ml/index.md

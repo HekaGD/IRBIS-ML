@@ -42,12 +42,13 @@
 | 38. Generalización, regularización, inicialización y normalización | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 39. Redes neuronales convolucionales (CNN): convolución, filtros y pooling | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 40. Redes neuronales recurrentes: RNN, LSTM y GRU | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 41. Redes residuales (ResNet) y redes neuronales de grafos (GNN) | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo III, Unidad 17, Clase 41: Redes residuales (ResNet) y redes neuronales de grafos (GNN). Lecturas orientativas: Prince caps. 11 y 13.
+Módulo IV, Unidad 18, Clase 42: Atención y Transformers. Lecturas orientativas: Prince cap. 12; Zhang cap. 11.
 
 ## Cómo retomar el curso
 

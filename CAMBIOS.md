@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 41 — Redes residuales (ResNet) y redes neuronales de grafos (GNN)
+
+- Unidad 17: bloques residuales, Laplacianos, GCN, mensajes y simetrías físicas. Cierre del Módulo III.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional en CPU.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–40.
+
 ## Clase 40 — Redes neuronales recurrentes: RNN, LSTM y GRU
 
 - Unidad 16: recurrencia, BPTT, compuertas, predicción causal y horizonte físico.
