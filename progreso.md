@@ -45,12 +45,13 @@
 | 41. Redes residuales (ResNet) y redes neuronales de grafos (GNN) | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 42. Mecanismos de atención y Transformers | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 43. LLM y aplicaciones: tokenización, preentrenamiento y RAG | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 44. Autoencoders y modelos generativos | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo IV, Unidad 20, Clase 44: Autoencoders y modelos generativos. Lecturas orientativas: Prince y Bishop, modelos generativos y autoencoders; comprobar secciones en los ejemplares locales.
+Módulo IV, Unidad 21, Clase 45: Modelos de difusión. Lecturas orientativas: Prince, cap. 18; consultar secciones exactas en el ejemplar local.
 
 ## Cómo retomar el curso
 

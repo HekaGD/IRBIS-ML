@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 44 — Autoencoders y modelos generativos
+
+- Unidad 20: AE lineal, denoising, VAE, ELBO, reparametrización y fundamentos GAN.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional en CPU.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–43.
+
 ## Clase 43 — LLM y aplicaciones: tokenización, preentrenamiento y RAG
 
 - Unidad 19: BPE, NLL, perplexity, decodificación, adaptación de rango bajo, recuperación y modelo causal.
