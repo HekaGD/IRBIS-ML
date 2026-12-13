@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 39 — Redes neuronales convolucionales (CNN): convolución, filtros y pooling
+
+- Unidad 15: correlación cruzada, geometría, canales, backward, pooling y difracción.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional en CPU.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–38.
+
 ## Clase 38 — Generalización, regularización, inicialización y normalización
 
 - Unidad 14: regularización, inicializaciones, dropout, normalización y clipping.

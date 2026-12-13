@@ -55,6 +55,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 36: Perceptrón y redes neuronales multicapa](modulos/deep-learning/clase-36/teoria.md).
 - [Clase 37: Entrenamiento de redes neuronales y backpropagation](modulos/deep-learning/clase-37/teoria.md).
 - [Clase 38: Generalización, regularización, inicialización y normalización](modulos/deep-learning/clase-38/teoria.md).
+- [Clase 39: Redes neuronales convolucionales (CNN): convolución, filtros y pooling](modulos/deep-learning/clase-39/teoria.md).
 
 ## Metodología
 

@@ -511,6 +511,19 @@ project:
         title: Evaluación
       - file: modulos/deep-learning/clase-38/referencias.md
         title: Referencias
+    - file: modulos/deep-learning/clase-39/teoria.md
+      title: "Clase 39 · Redes neuronales convolucionales (CNN): convolución, filtros y pooling"
+      children:
+      - file: modulos/deep-learning/clase-39/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/deep-learning/clase-39/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/deep-learning/clase-39/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/deep-learning/clase-39/evaluacion.md
+        title: Evaluación
+      - file: modulos/deep-learning/clase-39/referencias.md
+        title: Referencias
   - file: modulos/ia-avanzada/index.md
     title: IV. IA avanzada y generativa
   - file: modulos/scientific-ml/index.md
