@@ -115,6 +115,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-08/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-09/teoria.md
+      title: Clase 09 · Cálculo diferencial y vectorial
+      children:
+      - file: modulos/fundamentos/clase-09/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-09/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-09/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-09/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-09/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

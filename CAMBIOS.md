@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 09 — Cálculo diferencial y vectorial
+
+- Teoría extendida: 24 apartados, 15 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.
+- Laboratorio y soluciones ejecutados; nueve figuras con paneles comparativos.
+- Actualización puntual de navegación y progreso con respaldo externo; clases 01–08 preservadas.
+- Compilación HTML y publicación de GitHub Pages pendientes.
+
 ## Clase 08 — Descomposiciones matriciales y SVD
 
 - Teoría extendida (24 apartados, doce ejemplos resueltos), seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.

@@ -10,12 +10,13 @@
 | 06. Geometría y transformaciones lineales | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 07. Autovalores, autovectores y diagonalización | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 08. Descomposiciones matriciales y SVD | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 09. Cálculo diferencial y vectorial | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo I, Unidad 4, Clase 09: cálculo diferencial y vectorial (derivadas, gradientes, Jacobianos y Hessianos; regla de la cadena). Fuente principal: Deisenroth et al., capítulo 5. Las clases 07–08 completan la ampliación de la Unidad 3 sin cambiar las 35 unidades del plan general. El material disponible no equivale a una clase aprobada.
+Módulo I, Unidad 4, Clase 10: diferenciación matricial, regla de la cadena y diferenciación automática. Fuentes principales: Deisenroth et al., §§5.4–5.6; Zhang et al., §2.5; Prince, capítulo 7. El material disponible no equivale a una clase aprobada.
 
 ## Cómo retomar el curso
 
