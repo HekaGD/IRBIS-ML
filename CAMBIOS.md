@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Clase 24 — Clasificación generativa, Naive Bayes, LDA y QDA
+
+- Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–23.
+
 ## Clase 23 — Regresión logística y clasificación probabilística
 
 - Inicio de Unidad 7: clasificación.

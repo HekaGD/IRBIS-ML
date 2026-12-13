@@ -25,12 +25,13 @@
 | 21. Regresión lineal simple y múltiple | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 22. Regresión polinomial, funciones de base y regularización | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 23. Regresión logística y clasificación probabilística | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 24. Clasificación generativa, Naive Bayes, LDA y QDA | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 7, Clase 24: clasificación generativa, Naive Bayes, LDA y QDA. Lecturas orientativas: Bishop §§2.4 y 4.2.
+Módulo II, Unidad 7, Clase 25: k vecinos más próximos y clasificación basada en distancias. Lecturas orientativas: Bhatia §9.10 y Bishop §2.5.
 
 ## Cómo retomar el curso
 
