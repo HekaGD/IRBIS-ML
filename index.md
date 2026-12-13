@@ -46,6 +46,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 30: boosting, AdaBoost y Gradient Boosting](modulos/machine-learning/clase-30/teoria.md).
 - [Clase 31: K-means y agrupamiento basado en distancias](modulos/machine-learning/clase-31/teoria.md).
 - [Clase 32: DBSCAN y agrupamiento jerárquico](modulos/machine-learning/clase-32/teoria.md).
+- [Clase 33: Mezclas gaussianas y algoritmo EM](modulos/machine-learning/clase-33/teoria.md).
 
 ## Metodología
 

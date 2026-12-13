@@ -34,12 +34,13 @@
 | 30. Boosting, AdaBoost y Gradient Boosting | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 31. K-means y agrupamiento basado en distancias | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 32. DBSCAN y agrupamiento jerárquico | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 33. Mezclas gaussianas y algoritmo EM | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 10, Clase 33: Mezclas gaussianas y algoritmo EM. Lecturas orientativas: Bishop PRML §§9.2–9.4; ESL §14.3.7.
+Módulo II, Unidad 10, Clase 34: PCA y reducción de dimensionalidad. Lecturas orientativas: Bishop PRML §12.1; Deisenroth cap. 10.
 
 ## Cómo retomar el curso
 

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Clase 33 — Mezclas gaussianas y algoritmo EM
+
+- Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–32.
+
 ## Clase 32 — DBSCAN y agrupamiento jerárquico
 
 - Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.

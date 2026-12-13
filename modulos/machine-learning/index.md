@@ -13,7 +13,7 @@
 
 ## Estado
 
-Clases 21–32 disponibles. Clase 33 (Mezclas gaussianas y algoritmo EM) pendiente. Las demás unidades conservan su planificación.
+Clases 21–33 disponibles. Clase 34 (PCA y reducción de dimensionalidad) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 21: regresión lineal simple y múltiple](clase-21/teoria.md)
 - [Clase 22: regresión polinomial, funciones de base y regularización](clase-22/teoria.md)
@@ -27,3 +27,4 @@ Clases 21–32 disponibles. Clase 33 (Mezclas gaussianas y algoritmo EM) pendien
 - [Clase 30: boosting, AdaBoost y Gradient Boosting](clase-30/teoria.md)
 - [Clase 31: K-means y agrupamiento basado en distancias](clase-31/teoria.md)
 - [Clase 32: DBSCAN y agrupamiento jerárquico](clase-32/teoria.md)
+- [Clase 33: Mezclas gaussianas y algoritmo EM](clase-33/teoria.md)
