@@ -30,6 +30,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 17: estimación estadística, máxima verosimilitud y MAP](modulos/fundamentos/clase-17/teoria.md).
 - [Clase 18: intervalos de confianza y contrastes de hipótesis](modulos/fundamentos/clase-18/teoria.md).
 - [Clase 19: inferencia bayesiana](modulos/fundamentos/clase-19/teoria.md).
+- [Clase 20: teoría de la información, entropía y divergencia KL](modulos/fundamentos/clase-20/teoria.md).
 
 ## Metodología
 

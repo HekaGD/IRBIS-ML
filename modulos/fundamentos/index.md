@@ -12,7 +12,7 @@
 
 ## Estado
 
-Clases 01–19 disponibles. Clase 20 (teoría de la información y entropía) pendiente. Las demás unidades se desarrollarán progresivamente.
+Clases 01–20 disponibles. Material del Módulo I desarrollado; aprobación según evaluación personal. Siguiente: Módulo II, Unidad 6 (regresión). Las demás unidades se desarrollarán progresivamente.
 
 - [Clase 01: introducción a la IA](clase-01/teoria.md)
 - [Clase 02: Python](clase-02/teoria.md)
@@ -33,3 +33,4 @@ Clases 01–19 disponibles. Clase 20 (teoría de la información y entropía) pe
 - [Clase 17: estimación estadística, máxima verosimilitud y MAP](clase-17/teoria.md)
 - [Clase 18: intervalos de confianza y contrastes de hipótesis](clase-18/teoria.md)
 - [Clase 19: inferencia bayesiana](clase-19/teoria.md)
+- [Clase 20: teoría de la información, entropía y divergencia KL](clase-20/teoria.md)

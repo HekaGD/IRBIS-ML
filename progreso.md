@@ -21,12 +21,13 @@
 | 17. Estimación estadística, máxima verosimilitud y MAP | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 18. Intervalos de confianza y contrastes de hipótesis | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 19. Inferencia bayesiana | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 20. Teoría de la información, entropía y divergencia KL | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo I, Unidad 5, Clase 20: teoría de la información y entropía. Fuente principal: Deisenroth, §6.7, y Bishop, §1.6; complemento de Murphy. El material disponible no equivale a una clase aprobada.
+Módulo II, Unidad 6, Clase 21: regresión lineal simple y múltiple. Lecturas orientativas: Deisenroth, cap. 9, y Bishop, cap. 3. Módulo I: material de las clases 01–20 disponible; aprobación pendiente de los resultados personales.
 
 ## Cómo retomar el curso
 

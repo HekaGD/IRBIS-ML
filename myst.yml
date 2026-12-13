@@ -258,6 +258,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-19/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-20/teoria.md
+      title: Clase 20 · Teoría de la información, entropía y divergencia KL
+      children:
+      - file: modulos/fundamentos/clase-20/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-20/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-20/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-20/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-20/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

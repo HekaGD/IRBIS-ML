@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Clase 20 — Teoría de la información, entropía y divergencia KL
+
+- Teoría ilustrada: 23 apartados, 16 ejemplos resueltos, seis laboratorios y diez ejercicios.
+- Ocho figuras de los laboratorios incorporadas a la teoría; evaluación sobre 20 y repaso integrador del Módulo I.
+- Índices y progreso actualizados sin modificar clases 01–19.
+- Bibliografía corregida: Bishop §1.6 y Murphy cap. 5 como fuentes principales.
+- Material del Módulo I desarrollado; aprobación personal y publicación pendientes.
+
 ## Clase 19 — Inferencia bayesiana
 
 - Teoría ilustrada: 23 apartados, 16 ejemplos resueltos, seis laboratorios y diez ejercicios.
