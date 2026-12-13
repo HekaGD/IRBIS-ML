@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 05 — Fundamentos de álgebra lineal
+
+- Seis archivos de clase: teoría universitaria extendida, laboratorio, ejercicios, soluciones, evaluación y referencias.
+- Cinco bloques de laboratorio, diez ejercicios propuestos y evaluación de 20 puntos; laboratorio y soluciones ejecutados con nueve figuras en total.
+- Índice, portada, módulo, progreso e instrucciones actualizados mediante cambios puntuales con respaldo; no se reescriben las clases 01–04.
+- Compilación HTML y publicación de GitHub Pages pendientes de verificación.
+
 ## Clase 04 — Tratamiento de datos científicos
 
 - Edición extensa con 24 apartados, deducciones, ejemplos a mano, cinco prácticas, ocho ejercicios con soluciones y evaluación separada.

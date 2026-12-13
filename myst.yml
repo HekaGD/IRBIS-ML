@@ -63,6 +63,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-04/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-05/teoria.md
+      title: Clase 05 · Fundamentos de álgebra lineal
+      children:
+      - file: modulos/fundamentos/clase-05/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-05/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-05/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-05/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-05/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

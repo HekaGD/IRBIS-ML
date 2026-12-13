@@ -6,14 +6,14 @@
 | 02. Python | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 03. Computación científica con NumPy | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 04. Tratamiento de datos científicos | Disponible | Pendiente de registrar | Pendiente de registrar |
-| 05. Álgebra lineal: sistemas, espacios vectoriales y bases | Por redactar | — | — |
-| 06. Álgebra lineal: continuación | Por redactar | — | — |
+| 05. Álgebra lineal: sistemas, espacios vectoriales y bases | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 06. Geometría y transformaciones lineales | Por redactar | — | — |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo I, Unidad 3, Clase 05: álgebra lineal, sistemas de ecuaciones, espacios vectoriales, independencia lineal, bases y dimensión. Fuentes orientativas: Deisenroth et al., cap. 2. La Clase 06 continuará con la geometría y las descomposiciones según la extensión necesaria. Los números 05 y 06 no significan que la Unidad 3 deba completarse en solo dos clases.
+Módulo I, Unidad 3, Clase 06: geometría y transformaciones lineales (aplicaciones lineales, cambios de base, productos internos, normas, ortogonalidad y proyecciones). Fuente principal: Deisenroth et al., §§2.7 y cap. 3. Los autovalores y las descomposiciones se desarrollarán posteriormente con la extensión necesaria. El material disponible no equivale a una clase aprobada.
 
 ## Cómo retomar el curso
 

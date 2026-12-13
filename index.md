@@ -15,6 +15,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 03: computación científica con NumPy](modulos/fundamentos/clase-03/teoria.md).
 
 - [Clase 04: tratamiento de datos científicos](modulos/fundamentos/clase-04/teoria.md).
+- [Clase 05: fundamentos de álgebra lineal](modulos/fundamentos/clase-05/teoria.md).
 
 ## Metodología
 
