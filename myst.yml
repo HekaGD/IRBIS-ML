@@ -378,6 +378,19 @@ project:
         title: Evaluación
       - file: modulos/machine-learning/clase-28/referencias.md
         title: Referencias
+    - file: modulos/machine-learning/clase-29/teoria.md
+      title: Clase 29 · Bagging y Random Forest
+      children:
+      - file: modulos/machine-learning/clase-29/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/machine-learning/clase-29/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/machine-learning/clase-29/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/machine-learning/clase-29/evaluacion.md
+        title: Evaluación
+      - file: modulos/machine-learning/clase-29/referencias.md
+        title: Referencias
   - file: modulos/deep-learning/index.md
     title: III. Deep Learning
   - file: modulos/ia-avanzada/index.md

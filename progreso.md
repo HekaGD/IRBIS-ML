@@ -30,12 +30,13 @@
 | 26. Máquinas de vectores de soporte y margen máximo | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 27. Métodos kernel y SVM no lineales | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 28. Árboles de decisión para clasificación y regresión | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 29. Bagging y Random Forest | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 9, Clase 29: bagging y Random Forest. Lecturas orientativas: ESL §8.7 y cap. 15; Bhatia §9.8.
+Módulo II, Unidad 9, Clase 30: boosting, AdaBoost y Gradient Boosting. Lecturas orientativas: ESL cap. 10.
 
 ## Cómo retomar el curso
 

@@ -13,7 +13,7 @@
 
 ## Estado
 
-Clases 21–28 disponibles. Clase 29 (bagging y Random Forest) pendiente. Las demás unidades conservan su planificación.
+Clases 21–29 disponibles. Clase 30 (boosting, AdaBoost y Gradient Boosting) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 21: regresión lineal simple y múltiple](clase-21/teoria.md)
 - [Clase 22: regresión polinomial, funciones de base y regularización](clase-22/teoria.md)
@@ -23,3 +23,4 @@ Clases 21–28 disponibles. Clase 29 (bagging y Random Forest) pendiente. Las de
 - [Clase 26: máquinas de vectores de soporte y margen máximo](clase-26/teoria.md)
 - [Clase 27: métodos kernel y SVM no lineales](clase-27/teoria.md)
 - [Clase 28: árboles de decisión para clasificación y regresión](clase-28/teoria.md)
+- [Clase 29: bagging y Random Forest](clase-29/teoria.md)

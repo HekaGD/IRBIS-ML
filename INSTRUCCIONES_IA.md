@@ -7,4 +7,4 @@ No resumir una clase universitaria para ahorrar espacio en el chat. Conservar ex
 
 Desde Clase 15: exportar las figuras didácticas de los laboratorios a una carpeta `figuras` dentro de cada clase, referenciarlas en la teoría mediante rutas relativas y verificar que el instalador las incluya. Mantener figuras accesibles sin ejecutar notebooks. Si se incluyen recursos interactivos, distinguir visualización en el sitio de uso local.
 
-Próximo encargo: Módulo II, Unidad 9, Clase 29: bagging y Random Forest. Consultar ESL §8.7, cap. 15 y Bhatia §9.8; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo II se guardan bajo modulos/machine-learning/, preservar clases 01–28 y no presumir aprobación.
+Próximo encargo: Módulo II, Unidad 9, Clase 30: boosting, AdaBoost y Gradient Boosting. Consultar ESL cap. 10; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo II se guardan bajo modulos/machine-learning/, preservar clases 01–29 y no presumir aprobación.
