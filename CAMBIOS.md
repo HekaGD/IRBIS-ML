@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 19 — Inferencia bayesiana
+
+- Teoría ilustrada: 23 apartados, 16 ejemplos resueltos, seis laboratorios y diez ejercicios.
+- Ocho figuras de los laboratorios incorporadas a la teoría; evaluación sobre 20.
+- Índices y progreso actualizados sin modificar clases 01–18.
+- Material disponible no implica aprobación. Publicación pendiente.
+
 ## Clase 18 — Intervalos de confianza y contrastes de hipótesis
 
 - Teoría ilustrada: 22 apartados, 16 ejemplos resueltos, seis laboratorios y diez ejercicios.

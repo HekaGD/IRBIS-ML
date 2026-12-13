@@ -7,4 +7,4 @@ No resumir una clase universitaria para ahorrar espacio en el chat. Conservar ex
 
 Desde Clase 15: exportar las figuras didácticas de los laboratorios a una carpeta `figuras` dentro de cada clase, referenciarlas en la teoría mediante rutas relativas y verificar que el instalador las incluya. Mantener figuras accesibles sin ejecutar notebooks. Si se incluyen recursos interactivos, distinguir visualización en el sitio de uso local.
 
-Próximo encargo: Módulo I, Unidad 5, Clase 19: inferencia bayesiana. Utilizar Casella y Berger, §§7.2.3 y 9.2.4, y Bishop y Deisenroth como complementos; mantener el estándar universitario extendido e ilustrado, preservar las clases 01–18 y no presumir aprobación.
+Próximo encargo: Módulo I, Unidad 5, Clase 20: teoría de la información y entropía. Utilizar Deisenroth, §6.7, y Bishop, §1.6, con Murphy como complemento; mantener el estándar universitario extendido e ilustrado, preservar las clases 01–19 y no presumir aprobación.

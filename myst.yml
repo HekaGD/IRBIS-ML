@@ -245,6 +245,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-18/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-19/teoria.md
+      title: Clase 19 · Inferencia bayesiana
+      children:
+      - file: modulos/fundamentos/clase-19/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-19/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-19/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-19/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-19/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md
