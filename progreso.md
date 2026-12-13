@@ -31,12 +31,13 @@
 | 27. Métodos kernel y SVM no lineales | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 28. Árboles de decisión para clasificación y regresión | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 29. Bagging y Random Forest | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 30. Boosting, AdaBoost y Gradient Boosting | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 9, Clase 30: boosting, AdaBoost y Gradient Boosting. Lecturas orientativas: ESL cap. 10.
+Módulo II, Unidad 10, Clase 31: K-means y agrupamiento basado en distancias. Lecturas orientativas: Bishop PRML §9.1; Deisenroth cap. 10.
 
 ## Cómo retomar el curso
 

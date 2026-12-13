@@ -43,6 +43,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 27: métodos kernel y SVM no lineales](modulos/machine-learning/clase-27/teoria.md).
 - [Clase 28: árboles de decisión para clasificación y regresión](modulos/machine-learning/clase-28/teoria.md).
 - [Clase 29: bagging y Random Forest](modulos/machine-learning/clase-29/teoria.md).
+- [Clase 30: boosting, AdaBoost y Gradient Boosting](modulos/machine-learning/clase-30/teoria.md).
 
 ## Metodología
 
