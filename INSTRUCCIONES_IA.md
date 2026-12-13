@@ -7,4 +7,4 @@ No resumir una clase universitaria para ahorrar espacio en el chat. Conservar ex
 
 Desde Clase 15: exportar las figuras didácticas de los laboratorios a una carpeta `figuras` dentro de cada clase, referenciarlas en la teoría mediante rutas relativas y verificar que el instalador las incluya. Mantener figuras accesibles sin ejecutar notebooks. Si se incluyen recursos interactivos, distinguir visualización en el sitio de uso local.
 
-Próximo encargo: Módulo II, Unidad 8, Clase 26: máquinas de vectores de soporte y margen máximo. Consultar Deisenroth cap. 12 y Bishop §7.1; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo II se guardan bajo modulos/machine-learning/, preservar clases 01–25 y no presumir aprobación.
+Próximo encargo: Módulo II, Unidad 8, Clase 27: métodos kernel y SVM no lineales. Consultar Deisenroth §12.4, Bishop §7.1 y Schölkopf y Smola cap. 2; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo II se guardan bajo modulos/machine-learning/, preservar clases 01–26 y no presumir aprobación.

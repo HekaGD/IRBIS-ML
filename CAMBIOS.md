@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Clase 26 — Máquinas de vectores de soporte y margen máximo
+
+- Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–25.
+
 ## Clase 25 — K vecinos más próximos y clasificación basada en distancias
 
 - Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
