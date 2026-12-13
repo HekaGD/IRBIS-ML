@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 12 — Optimización avanzada y restricciones
+
+- Teoría extendida: 23 apartados, 14 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.
+- Laboratorio y soluciones ejecutados; siete figuras, varias con paneles comparativos.
+- Actualización puntual de navegación y progreso con respaldo externo; clases 01–11 preservadas.
+- Cierre del material de la Unidad 4; no implica aprobación. Compilación HTML y publicación de GitHub Pages pendientes.
+
 ## Clase 11 — Optimización matemática y descenso del gradiente
 
 - Teoría extendida: 24 apartados, 14 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.

@@ -12,7 +12,7 @@
 
 ## Estado
 
-Clases 01–11 disponibles. Clase 12 (optimización avanzada y restricciones) pendiente. Las demás unidades se desarrollarán progresivamente.
+Clases 01–12 disponibles. Clase 13 (fundamentos de probabilidad) pendiente. Las demás unidades se desarrollarán progresivamente.
 
 - [Clase 01: introducción a la IA](clase-01/teoria.md)
 - [Clase 02: Python](clase-02/teoria.md)
@@ -25,3 +25,4 @@ Clases 01–11 disponibles. Clase 12 (optimización avanzada y restricciones) pe
 - [Clase 09: cálculo diferencial y vectorial](clase-09/teoria.md)
 - [Clase 10: diferenciación matricial y automática](clase-10/teoria.md)
 - [Clase 11: optimización matemática y descenso del gradiente](clase-11/teoria.md)
+- [Clase 12: optimización avanzada y restricciones](clase-12/teoria.md)
