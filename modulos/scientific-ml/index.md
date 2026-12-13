@@ -1,0 +1,16 @@
+# V. Scientific Machine Learning
+
+120 horas · 12 semanas.
+
+| Unidad | Semanas | Tema | Contenidos | Lectura orientativa | Práctica |
+|---|---|---|---|---|---|
+| 24 | 49–50 | Física estadística y ML | Boltzmann, partición, modelos energéticos, máxima entropía, Ising, Monte Carlo | Rauf; Murphy | Transiciones de fase |
+| 25 | 51–52 | PINNs | EDO, EDP, condiciones, autodiferenciación, residuo físico | Calin 1–3, 9 (selecciones) | PINN para oscilador |
+| 26 | 53–54 | Sistemas dinámicos | Neural ODEs, redes lagrangianas y hamiltonianas, conservación | Calin 3–6, 15 (selecciones) | Integración y conservación |
+| 27 | 55–56 | Ecuaciones de física matemática | Poisson, Laplace, calor, onda, Schrödinger, Hamilton-Jacobi | Calin 2, 7–9 (selecciones) | Comparar PINN con método numérico |
+| 28 | 57–58 | Problemas inversos | Identificación, reconstrucción de campos, regularización, leyes físicas | Calin 10–14 (selecciones) | Inferir parámetros físicos |
+| 29 | 59–60 | Aplicaciones científicas avanzadas | Anomalías, GP, optimización bayesiana, gemelos digitales, materiales, cuántica | Calin; Rauf; Murphy | Cuantificar incertidumbre |
+
+## Estado
+
+Módulo planificado; lecciones aún no redactadas.

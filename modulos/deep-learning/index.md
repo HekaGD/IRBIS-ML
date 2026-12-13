@@ -1,0 +1,16 @@
+# III. Deep Learning
+
+120 horas · 12 semanas.
+
+| Unidad | Semanas | Tema | Contenidos | Lectura orientativa | Práctica |
+|---|---|---|---|---|---|
+| 12 | 25–26 | Perceptrón y MLP | Activaciones, propagación hacia adelante, aproximación universal | Prince 2–4; Zhang 4–5; Welch Labs | Red multicapa |
+| 13 | 27–28 | Entrenamiento y backpropagation | Pérdidas, SGD, Momentum, Adam, diferenciación automática | Prince 5–7; Zhang 2, 3, 12 | Red desde cero con NumPy |
+| 14 | 29–30 | Generalización y optimización | Dropout, normalización, inicialización, early stopping, gradientes | Prince 8–9; Bishop DL | Experimentos de regularización |
+| 15 | 31–32 | CNN | Convolución, padding, stride, pooling, arquitecturas, transferencia | Prince 10–11; Zhang 7–8 | Clasificar patrones de difracción |
+| 16 | 33–34 | RNN y series temporales | RNN, LSTM, GRU, predicción temporal | Zhang 9–10; Bishop DL | Predicción de sistema dinámico |
+| 17 | 35–36 | ResNet y GNN | Conexiones residuales, grafos, agregación, moléculas | Prince 11, 13; Zhang | Modelo de interacciones |
+
+## Estado
+
+Módulo planificado; lecciones aún no redactadas.

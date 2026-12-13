@@ -1,0 +1,10 @@
+.venv/
+_build/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+biblioteca-privada/
+notas-privadas/
+*.pdf
+.DS_Store

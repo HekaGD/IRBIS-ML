@@ -1,0 +1,20 @@
+# IRBIS ML
+
+**Física · Machine Learning · Deep Learning · Inteligencia Artificial**
+
+Libro científico digital en construcción. Formación universitaria desde los fundamentos matemáticos hasta Scientific Machine Learning, con código reproducible y problemas de física.
+
+## Empieza aquí
+
+- [Plan de estudios](plan.md): seis módulos, 35 unidades, 720 horas.
+- [Guía de instalación y publicación](guia.md): Windows, Jupyter Book y GitHub.
+- [Registro de progreso](progreso.md): estado y próxima clase.
+- [Bibliografía](bibliografia.md): 18 fuentes de la biblioteca de IRBIS ML.
+- [Clase 01: introducción](modulos/fundamentos/clase-01/teoria.md).
+- [Clase 02: fundamentos de Python](modulos/fundamentos/clase-02/teoria.md).
+
+## Metodología
+
+Concepto → deducción → cálculo a mano → implementación desde cero → biblioteca científica → aplicación física → evaluación. Cada clase incluye teoría, cuaderno ejecutable, ejercicios y soluciones separadas.
+
+Los datos de los ejemplos son simulados. No se publican libros completos ni resultados personales. El material de las clases 01 y 02 es una edición organizada de las lecciones previas, con erratas numéricas corregidas.

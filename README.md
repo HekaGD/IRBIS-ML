@@ -1,0 +1,17 @@
+# IRBIS ML
+
+Curso científico de Machine Learning e IA para estudiantes de Física. Jupyter Book 2 + notebooks Python + GitHub Pages.
+
+Consulta [guia.md](guia.md) para instalación, vista local y publicación. Consulta [plan.md](plan.md) para el programa completo y [progreso.md](progreso.md) para retomar la clase siguiente.
+
+## Inicio rápido (Windows, PowerShell)
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\jupyter.exe book start
+```
+
+Si usas el ejecutable `jupyter-book` directamente, la alternativa es `.\.venv\Scripts\jupyter-book.exe start`. Abre la dirección indicada en la terminal. Detén con Ctrl+C.
+
+Este paquete contiene apuntes originales y referencias, no los libros completos. Las dos primeras clases están redactadas, el resto es un plan de trabajo. El flujo de publicación necesita una cuenta de GitHub y autorización del propietario.

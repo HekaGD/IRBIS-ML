@@ -1,0 +1,16 @@
+# II. Machine Learning clásico
+
+120 horas · 12 semanas.
+
+| Unidad | Semanas | Tema | Contenidos | Lectura orientativa | Práctica |
+|---|---|---|---|---|---|
+| 6 | 13–14 | Regresión | Mínimos cuadrados, regresión simple, múltiple, polinomial | Bhatia; Bishop PRML 3; Deisenroth 9 | Estimar una constante elástica |
+| 7 | 15–16 | Clasificación | Logística, Naive Bayes, KNN, LDA, QDA | Bhatia; Bishop PRML 4; ESL 4 | Clasificar señales |
+| 8 | 17–18 | SVM y kernels | Hiperplanos, márgenes, SVM, funciones kernel | Schölkopf y Smola; Bishop PRML 6–7; Deisenroth 12 | Clasificar estados físicos |
+| 9 | 19–20 | Árboles y ensambles | Árboles, bagging, random forest, boosting | Bhatia; ESL 9–10, 15–16 | Predicción no lineal |
+| 10 | 21–22 | Aprendizaje no supervisado | K-means, DBSCAN, jerárquico, GMM, EM, PCA | Bishop PRML 9, 12; Deisenroth 10–11 | Explorar fases de Ising |
+| 11 | 23–24 | Evaluación y selección | Separación de datos, métricas, L1/L2, validación cruzada, hiperparámetros | ESL 7; Bhatia; Bishop PRML | Comparar cuatro algoritmos |
+
+## Estado
+
+Módulo planificado; lecciones aún no redactadas.
