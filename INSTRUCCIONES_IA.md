@@ -7,4 +7,4 @@ No resumir una clase universitaria para ahorrar espacio en el chat. Conservar ex
 
 Desde Clase 15: exportar las figuras didácticas de los laboratorios a una carpeta `figuras` dentro de cada clase, referenciarlas en la teoría mediante rutas relativas y verificar que el instalador las incluya. Mantener figuras accesibles sin ejecutar notebooks. Si se incluyen recursos interactivos, distinguir visualización en el sitio de uso local.
 
-Próximo encargo: Módulo III, Unidad 12, Clase 36: Perceptrón y redes neuronales multicapa. Consultar Prince caps. 2–4 y Zhang caps. 4–5; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo III se guardan bajo modulos/deep-learning/, preservar clases 01–35 y no presumir aprobación.
+Próximo encargo: Módulo III, Unidad 13, Clase 37: Entrenamiento de redes neuronales y backpropagation. Consultar Prince caps. 5–7 y Zhang §5.3; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo III se guardan bajo modulos/deep-learning/, preservar clases 01–36 y no presumir aprobación.

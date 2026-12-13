@@ -471,6 +471,20 @@ project:
         title: Referencias
   - file: modulos/deep-learning/index.md
     title: III. Deep Learning
+    children:
+    - file: modulos/deep-learning/clase-36/teoria.md
+      title: Clase 36 · Perceptrón y redes neuronales multicapa
+      children:
+      - file: modulos/deep-learning/clase-36/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/deep-learning/clase-36/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/deep-learning/clase-36/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/deep-learning/clase-36/evaluacion.md
+        title: Evaluación
+      - file: modulos/deep-learning/clase-36/referencias.md
+        title: Referencias
   - file: modulos/ia-avanzada/index.md
     title: IV. IA avanzada y generativa
   - file: modulos/scientific-ml/index.md

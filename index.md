@@ -50,6 +50,10 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 34: PCA y reducción de dimensionalidad](modulos/machine-learning/clase-34/teoria.md).
 - [Clase 35: Evaluación y selección de modelos](modulos/machine-learning/clase-35/teoria.md).
 
+### Módulo III · Deep Learning
+
+- [Clase 36: Perceptrón y redes neuronales multicapa](modulos/deep-learning/clase-36/teoria.md).
+
 ## Metodología
 
 Concepto → deducción → cálculo a mano → implementación desde cero → biblioteca científica → aplicación física → evaluación. Cada clase incluye teoría, cuaderno ejecutable, ejercicios y soluciones separadas.

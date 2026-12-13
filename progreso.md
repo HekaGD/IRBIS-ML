@@ -37,12 +37,13 @@
 | 33. Mezclas gaussianas y algoritmo EM | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 34. PCA y reducción de dimensionalidad | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 35. Evaluación y selección de modelos | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 36. Perceptrón y redes neuronales multicapa | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo III, Unidad 12, Clase 36: Perceptrón y redes neuronales multicapa. Lecturas orientativas: Prince caps. 2–4; Zhang caps. 4–5.
+Módulo III, Unidad 13, Clase 37: Entrenamiento de redes neuronales y backpropagation. Lecturas orientativas: Prince caps. 5–7; Zhang §5.3.
 
 ## Cómo retomar el curso
 

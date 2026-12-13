@@ -13,4 +13,6 @@
 
 ## Estado
 
-Módulo planificado; lecciones aún no redactadas.
+Clase 36 disponible. Clase 37 (Entrenamiento de redes neuronales y backpropagation) pendiente. Las demás unidades conservan su planificación.
+
+- [Clase 36: Perceptrón y redes neuronales multicapa](clase-36/teoria.md)
