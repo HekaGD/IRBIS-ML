@@ -14,8 +14,10 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 02: fundamentos de Python](modulos/fundamentos/clase-02/teoria.md).
 - [Clase 03: computación científica con NumPy](modulos/fundamentos/clase-03/teoria.md).
 
+- [Clase 04: tratamiento de datos científicos](modulos/fundamentos/clase-04/teoria.md).
+
 ## Metodología
 
 Concepto → deducción → cálculo a mano → implementación desde cero → biblioteca científica → aplicación física → evaluación. Cada clase incluye teoría, cuaderno ejecutable, ejercicios y soluciones separadas.
 
-Los datos de los ejemplos son simulados. No se publican libros completos ni resultados personales. El material de las clases 01 y 02 es una edición organizada de las lecciones previas, con erratas numéricas corregidas.
+Los datos de los ejemplos son simulados. No se publican libros completos ni resultados personales. Las clases 01 y 02 se migraron como apuntes reorganizados; desde la Clase 04 se preservará el desarrollo universitario extenso, con explicaciones, deducciones, ejemplos y laboratorios completos.

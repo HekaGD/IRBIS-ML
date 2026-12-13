@@ -12,8 +12,9 @@
 
 ## Estado
 
-Clases 01, 02 y 03 disponibles. Clase 04 (tratamiento de datos científicos) pendiente. Las demás unidades se desarrollarán progresivamente.
+Clases 01–04 disponibles. Clase 05 (introducción al álgebra lineal) pendiente. Las demás unidades se desarrollarán progresivamente.
 
 - [Clase 01: introducción a la IA](clase-01/teoria.md)
 - [Clase 02: Python](clase-02/teoria.md)
 - [Clase 03: computación científica con NumPy](clase-03/teoria.md)
+- [Clase 04: tratamiento de datos científicos](clase-04/teoria.md)

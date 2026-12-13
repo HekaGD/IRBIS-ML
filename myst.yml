@@ -50,6 +50,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-03/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-04/teoria.md
+      title: Clase 04 · Tratamiento de datos científicos
+      children:
+      - file: modulos/fundamentos/clase-04/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-04/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-04/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-04/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-04/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

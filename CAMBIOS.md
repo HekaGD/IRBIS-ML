@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 04 — Tratamiento de datos científicos
+
+- Edición extensa con 24 apartados, deducciones, ejemplos a mano, cinco prácticas, ocho ejercicios con soluciones y evaluación separada.
+- Nueve figuras guardadas en el laboratorio; laboratorio y soluciones ejecutados. Índice, progreso y portada actualizados.
+- Instalador fuera del repositorio: detecta modificaciones de la versión Clase 03, copia únicamente archivos previstos y guarda respaldo externo.
+- Las clases 01–03 y el flujo de GitHub Actions se mantienen intactos. Las clases 05 y 06 quedan pendientes.
+
 ## Clase 03 — Computación científica con NumPy
 
 - Se añadieron seis archivos: teoría, laboratorio, ejercicios, soluciones, evaluación y referencias.
