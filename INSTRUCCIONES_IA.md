@@ -7,4 +7,4 @@ No resumir una clase universitaria para ahorrar espacio en el chat. Conservar ex
 
 Desde Clase 15: exportar las figuras didácticas de los laboratorios a una carpeta `figuras` dentro de cada clase, referenciarlas en la teoría mediante rutas relativas y verificar que el instalador las incluya. Mantener figuras accesibles sin ejecutar notebooks. Si se incluyen recursos interactivos, distinguir visualización en el sitio de uso local.
 
-Próximo encargo: Módulo II, Unidad 10, Clase 31: K-means y agrupamiento basado en distancias. Consultar Bishop PRML §9.1; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo II se guardan bajo modulos/machine-learning/, preservar clases 01–30 y no presumir aprobación.
+Próximo encargo: Módulo II, Unidad 10, Clase 32: DBSCAN y agrupamiento jerárquico. Consultar ESL §14.3 y Bhatia; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo II se guardan bajo modulos/machine-learning/, preservar clases 01–31 y no presumir aprobación.

@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Clase 31 — K-means y agrupamiento basado en distancias
+
+- Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–30.
+
 ## Clase 30 — Boosting, AdaBoost y Gradient Boosting
 
 - Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.

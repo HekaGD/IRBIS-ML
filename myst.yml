@@ -404,6 +404,19 @@ project:
         title: Evaluación
       - file: modulos/machine-learning/clase-30/referencias.md
         title: Referencias
+    - file: modulos/machine-learning/clase-31/teoria.md
+      title: Clase 31 · K-means y agrupamiento basado en distancias
+      children:
+      - file: modulos/machine-learning/clase-31/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/machine-learning/clase-31/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/machine-learning/clase-31/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/machine-learning/clase-31/evaluacion.md
+        title: Evaluación
+      - file: modulos/machine-learning/clase-31/referencias.md
+        title: Referencias
   - file: modulos/deep-learning/index.md
     title: III. Deep Learning
   - file: modulos/ia-avanzada/index.md

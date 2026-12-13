@@ -13,7 +13,7 @@
 
 ## Estado
 
-Clases 21–30 disponibles. Clase 31 (K-means y agrupamiento basado en distancias) pendiente. Las demás unidades conservan su planificación.
+Clases 21–31 disponibles. Clase 32 (DBSCAN y agrupamiento jerárquico) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 21: regresión lineal simple y múltiple](clase-21/teoria.md)
 - [Clase 22: regresión polinomial, funciones de base y regularización](clase-22/teoria.md)
@@ -25,3 +25,4 @@ Clases 21–30 disponibles. Clase 31 (K-means y agrupamiento basado en distancia
 - [Clase 28: árboles de decisión para clasificación y regresión](clase-28/teoria.md)
 - [Clase 29: bagging y Random Forest](clase-29/teoria.md)
 - [Clase 30: boosting, AdaBoost y Gradient Boosting](clase-30/teoria.md)
+- [Clase 31: K-means y agrupamiento basado en distancias](clase-31/teoria.md)
