@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 14 — Variables aleatorias y distribuciones de probabilidad
+
+- Teoría extendida: 22 apartados, 16 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.
+- Laboratorio y soluciones ejecutados; seis figuras de dos paneles. Datos sintéticos de conteo, desintegración, ruido, energía y transformaciones.
+- Actualización puntual de navegación y progreso con respaldo externo; clases 01–13 preservadas.
+- No implica aprobación. Compilación HTML y publicación de GitHub Pages pendientes.
+
 ## Clase 13 — Fundamentos de probabilidad y teorema de Bayes
 
 - Teoría extendida: 23 apartados, 14 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.

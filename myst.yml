@@ -180,6 +180,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-13/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-14/teoria.md
+      title: Clase 14 · Variables aleatorias y distribuciones de probabilidad
+      children:
+      - file: modulos/fundamentos/clase-14/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-14/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-14/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-14/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-14/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

@@ -12,7 +12,7 @@
 
 ## Estado
 
-Clases 01–13 disponibles. Clase 14 (variables aleatorias y distribuciones de probabilidad) pendiente. Las demás unidades se desarrollarán progresivamente.
+Clases 01–14 disponibles. Clase 15 (distribuciones multivariadas, esperanza y covarianza) pendiente. Las demás unidades se desarrollarán progresivamente.
 
 - [Clase 01: introducción a la IA](clase-01/teoria.md)
 - [Clase 02: Python](clase-02/teoria.md)
@@ -27,3 +27,4 @@ Clases 01–13 disponibles. Clase 14 (variables aleatorias y distribuciones de p
 - [Clase 11: optimización matemática y descenso del gradiente](clase-11/teoria.md)
 - [Clase 12: optimización avanzada y restricciones](clase-12/teoria.md)
 - [Clase 13: fundamentos de probabilidad y teorema de Bayes](clase-13/teoria.md)
+- [Clase 14: variables aleatorias y distribuciones de probabilidad](clase-14/teoria.md)

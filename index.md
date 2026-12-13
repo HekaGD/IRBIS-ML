@@ -24,6 +24,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 11: optimización matemática y descenso del gradiente](modulos/fundamentos/clase-11/teoria.md).
 - [Clase 12: optimización avanzada y restricciones](modulos/fundamentos/clase-12/teoria.md).
 - [Clase 13: fundamentos de probabilidad y teorema de Bayes](modulos/fundamentos/clase-13/teoria.md).
+- [Clase 14: variables aleatorias y distribuciones de probabilidad](modulos/fundamentos/clase-14/teoria.md).
 
 ## Metodología
 
