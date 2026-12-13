@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 38 — Generalización, regularización, inicialización y normalización
+
+- Unidad 14: regularización, inicializaciones, dropout, normalización y clipping.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional en CPU.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–37.
+
 ## Clase 37 — Entrenamiento de redes neuronales y backpropagation
 
 - Unidad 13: derivación matricial, pérdidas, minibatches, optimizadores y gradcheck.

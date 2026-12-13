@@ -39,12 +39,13 @@
 | 35. Evaluación y selección de modelos | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 36. Perceptrón y redes neuronales multicapa | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 37. Entrenamiento de redes neuronales y backpropagation | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 38. Generalización, regularización, inicialización y normalización | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo III, Unidad 14, Clase 38: Generalización, regularización, inicialización y normalización. Lecturas orientativas: Prince caps. 7–9; Zhang §5.4 y cap. 6.
+Módulo III, Unidad 15, Clase 39: Redes neuronales convolucionales (CNN): convolución, filtros y pooling. Lecturas orientativas: Prince cap. 10; Zhang cap. 7.
 
 ## Cómo retomar el curso
 
