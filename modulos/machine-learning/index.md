@@ -13,7 +13,8 @@
 
 ## Estado
 
-Clases 21–22 disponibles. Clase 23 (regresión logística y clasificación probabilística) pendiente. Las demás unidades conservan su planificación.
+Clases 21–23 disponibles. Clase 24 (clasificación generativa, Naive Bayes, LDA y QDA) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 21: regresión lineal simple y múltiple](clase-21/teoria.md)
 - [Clase 22: regresión polinomial, funciones de base y regularización](clase-22/teoria.md)
+- [Clase 23: regresión logística y clasificación probabilística](clase-23/teoria.md)

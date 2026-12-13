@@ -300,6 +300,19 @@ project:
         title: Evaluación
       - file: modulos/machine-learning/clase-22/referencias.md
         title: Referencias
+    - file: modulos/machine-learning/clase-23/teoria.md
+      title: Clase 23 · Regresión logística y clasificación probabilística
+      children:
+      - file: modulos/machine-learning/clase-23/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/machine-learning/clase-23/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/machine-learning/clase-23/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/machine-learning/clase-23/evaluacion.md
+        title: Evaluación
+      - file: modulos/machine-learning/clase-23/referencias.md
+        title: Referencias
   - file: modulos/deep-learning/index.md
     title: III. Deep Learning
   - file: modulos/ia-avanzada/index.md

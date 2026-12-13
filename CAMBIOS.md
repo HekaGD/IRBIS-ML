@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 23 — Regresión logística y clasificación probabilística
+
+- Inicio de Unidad 7: clasificación.
+- Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–22.
+
 ## Clase 22 — Regresión polinomial, funciones de base y regularización
 
 - Cierre del material de Unidad 6: regresión.
