@@ -14,12 +14,13 @@
 | 10. Diferenciación matricial y automática | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 11. Optimización matemática y descenso del gradiente | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 12. Optimización avanzada y restricciones | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 13. Fundamentos de probabilidad y teorema de Bayes | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo I, Unidad 5, Clase 13: fundamentos de probabilidad. Fuente principal: Deisenroth et al., capítulo 6; complementos de Casella y Berger y Ahn. El material disponible no equivale a una clase aprobada.
+Módulo I, Unidad 5, Clase 14: variables aleatorias y distribuciones de probabilidad. Fuente principal: Deisenroth et al., §§6.2 y 6.4; complementos de Casella y Berger y Ahn. El material disponible no equivale a una clase aprobada.
 
 ## Cómo retomar el curso
 

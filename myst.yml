@@ -167,6 +167,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-12/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-13/teoria.md
+      title: Clase 13 · Fundamentos de probabilidad y teorema de Bayes
+      children:
+      - file: modulos/fundamentos/clase-13/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-13/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-13/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-13/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-13/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

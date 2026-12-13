@@ -23,6 +23,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 10: diferenciación matricial y automática](modulos/fundamentos/clase-10/teoria.md).
 - [Clase 11: optimización matemática y descenso del gradiente](modulos/fundamentos/clase-11/teoria.md).
 - [Clase 12: optimización avanzada y restricciones](modulos/fundamentos/clase-12/teoria.md).
+- [Clase 13: fundamentos de probabilidad y teorema de Bayes](modulos/fundamentos/clase-13/teoria.md).
 
 ## Metodología
 

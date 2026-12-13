@@ -12,7 +12,7 @@
 
 ## Estado
 
-Clases 01–12 disponibles. Clase 13 (fundamentos de probabilidad) pendiente. Las demás unidades se desarrollarán progresivamente.
+Clases 01–13 disponibles. Clase 14 (variables aleatorias y distribuciones de probabilidad) pendiente. Las demás unidades se desarrollarán progresivamente.
 
 - [Clase 01: introducción a la IA](clase-01/teoria.md)
 - [Clase 02: Python](clase-02/teoria.md)
@@ -26,3 +26,4 @@ Clases 01–12 disponibles. Clase 13 (fundamentos de probabilidad) pendiente. La
 - [Clase 10: diferenciación matricial y automática](clase-10/teoria.md)
 - [Clase 11: optimización matemática y descenso del gradiente](clase-11/teoria.md)
 - [Clase 12: optimización avanzada y restricciones](clase-12/teoria.md)
+- [Clase 13: fundamentos de probabilidad y teorema de Bayes](clase-13/teoria.md)

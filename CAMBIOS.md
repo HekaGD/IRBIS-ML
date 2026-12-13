@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 13 — Fundamentos de probabilidad y teorema de Bayes
+
+- Teoría extendida: 23 apartados, 14 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.
+- Laboratorio y soluciones ejecutados; seis figuras. Datos sintéticos de detección, ruido compartido y decisiones.
+- Actualización puntual de navegación y progreso con respaldo externo; clases 01–12 preservadas.
+- Inicio de la Unidad 5; no implica aprobación. Compilación HTML y publicación de GitHub Pages pendientes.
+
 ## Clase 12 — Optimización avanzada y restricciones
 
 - Teoría extendida: 23 apartados, 14 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.
