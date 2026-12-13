@@ -19,12 +19,13 @@
 | 15. Distribuciones multivariadas, esperanza y covarianza | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 16. Ley de los grandes números y teorema central del límite | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 17. Estimación estadística, máxima verosimilitud y MAP | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 18. Intervalos de confianza y contrastes de hipótesis | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo I, Unidad 5, Clase 18: intervalos de confianza y contrastes de hipótesis. Fuente principal: Casella y Berger, capítulos 8 y 9; complemento de Ahn. El material disponible no equivale a una clase aprobada.
+Módulo I, Unidad 5, Clase 19: inferencia bayesiana. Fuente principal: Casella y Berger, §§7.2.3 y 9.2.4; complementos de Bishop y Deisenroth. El material disponible no equivale a una clase aprobada.
 
 ## Cómo retomar el curso
 

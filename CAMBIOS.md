@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 18 — Intervalos de confianza y contrastes de hipótesis
+
+- Teoría ilustrada: 22 apartados, 16 ejemplos resueltos, seis laboratorios y diez ejercicios.
+- Ocho figuras de los laboratorios incorporadas a la teoría; evaluación sobre 20.
+- Índices y progreso actualizados sin modificar clases 01–17.
+- Material disponible no implica aprobación. Publicación pendiente.
+
 ## Clase 17 — Estimación estadística, máxima verosimilitud y MAP
 
 - Teoría ilustrada: 23 apartados, 16 ejemplos resueltos, seis laboratorios y diez ejercicios.

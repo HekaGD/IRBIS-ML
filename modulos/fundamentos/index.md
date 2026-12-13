@@ -12,7 +12,7 @@
 
 ## Estado
 
-Clases 01–17 disponibles. Clase 18 (intervalos de confianza y contrastes de hipótesis) pendiente. Las demás unidades se desarrollarán progresivamente.
+Clases 01–18 disponibles. Clase 19 (inferencia bayesiana) pendiente. Las demás unidades se desarrollarán progresivamente.
 
 - [Clase 01: introducción a la IA](clase-01/teoria.md)
 - [Clase 02: Python](clase-02/teoria.md)
@@ -31,3 +31,4 @@ Clases 01–17 disponibles. Clase 18 (intervalos de confianza y contrastes de hi
 - [Clase 15: distribuciones multivariadas, esperanza y covarianza](clase-15/teoria.md)
 - [Clase 16: ley de los grandes números y teorema central del límite](clase-16/teoria.md)
 - [Clase 17: estimación estadística, máxima verosimilitud y MAP](clase-17/teoria.md)
+- [Clase 18: intervalos de confianza y contrastes de hipótesis](clase-18/teoria.md)

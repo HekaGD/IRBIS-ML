@@ -28,6 +28,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 15: distribuciones multivariadas, esperanza y covarianza](modulos/fundamentos/clase-15/teoria.md).
 - [Clase 16: ley de los grandes números y teorema central del límite](modulos/fundamentos/clase-16/teoria.md).
 - [Clase 17: estimación estadística, máxima verosimilitud y MAP](modulos/fundamentos/clase-17/teoria.md).
+- [Clase 18: intervalos de confianza y contrastes de hipótesis](modulos/fundamentos/clase-18/teoria.md).
 
 ## Metodología
 
