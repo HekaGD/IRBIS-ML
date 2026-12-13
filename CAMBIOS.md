@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Clase 34 — PCA y reducción de dimensionalidad
+
+- Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–33.
+
 ## Clase 33 — Mezclas gaussianas y algoritmo EM
 
 - Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.

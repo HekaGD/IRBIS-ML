@@ -35,12 +35,13 @@
 | 31. K-means y agrupamiento basado en distancias | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 32. DBSCAN y agrupamiento jerárquico | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 33. Mezclas gaussianas y algoritmo EM | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 34. PCA y reducción de dimensionalidad | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 10, Clase 34: PCA y reducción de dimensionalidad. Lecturas orientativas: Bishop PRML §12.1; Deisenroth cap. 10.
+Módulo II, Unidad 11, Clase 35: Evaluación y selección de modelos. Lecturas orientativas: ESL cap. 7; Bhatia.
 
 ## Cómo retomar el curso
 
