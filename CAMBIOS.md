@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 22 — Regresión polinomial, funciones de base y regularización
+
+- Cierre del material de Unidad 6: regresión.
+- Teoría ilustrada: 23 apartados, 16 ejemplos resueltos, seis laboratorios y diez ejercicios.
+- Ocho figuras de los laboratorios incorporadas a la teoría; evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–21.
+
 ## Clase 21 — Regresión lineal simple y múltiple
 
 - Inicio del Módulo II, Unidad 6: regresión.

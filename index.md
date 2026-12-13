@@ -35,6 +35,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 ### Módulo II · Machine Learning clásico
 
 - [Clase 21: regresión lineal simple y múltiple](modulos/machine-learning/clase-21/teoria.md).
+- [Clase 22: regresión polinomial, funciones de base y regularización](modulos/machine-learning/clase-22/teoria.md).
 
 ## Metodología
 

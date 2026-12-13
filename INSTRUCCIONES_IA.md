@@ -7,4 +7,4 @@ No resumir una clase universitaria para ahorrar espacio en el chat. Conservar ex
 
 Desde Clase 15: exportar las figuras didácticas de los laboratorios a una carpeta `figuras` dentro de cada clase, referenciarlas en la teoría mediante rutas relativas y verificar que el instalador las incluya. Mantener figuras accesibles sin ejecutar notebooks. Si se incluyen recursos interactivos, distinguir visualización en el sitio de uso local.
 
-Próximo encargo: Módulo II, Unidad 6, Clase 22: regresión polinomial, funciones de base y regularización Ridge y Lasso. Consultar Deisenroth §9.2 y Bishop §§3.1–3.2; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo II se guardan bajo modulos/machine-learning/, preservar clases 01–21 y no presumir aprobación.
+Próximo encargo: Módulo II, Unidad 7, Clase 23: regresión logística y clasificación probabilística. Consultar Bishop §4.3 y Deisenroth cap. 12; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo II se guardan bajo modulos/machine-learning/, preservar clases 01–22 y no presumir aprobación.

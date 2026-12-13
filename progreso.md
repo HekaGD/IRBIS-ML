@@ -23,12 +23,13 @@
 | 19. Inferencia bayesiana | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 20. Teoría de la información, entropía y divergencia KL | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 21. Regresión lineal simple y múltiple | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 22. Regresión polinomial, funciones de base y regularización | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 6, Clase 22: regresión polinomial, funciones de base y regularización Ridge y Lasso. Lecturas orientativas: Deisenroth §9.2 y Bishop §§3.1–3.2.
+Módulo II, Unidad 7, Clase 23: regresión logística y clasificación probabilística. Lecturas orientativas: Bishop §4.3 y Deisenroth cap. 12.
 
 ## Cómo retomar el curso
 
