@@ -128,6 +128,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-09/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-10/teoria.md
+      title: Clase 10 · Diferenciación matricial y automática
+      children:
+      - file: modulos/fundamentos/clase-10/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-10/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-10/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-10/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-10/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

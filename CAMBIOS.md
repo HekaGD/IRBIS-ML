@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 10 — Diferenciación matricial y automática
+
+- Teoría extendida: 25 apartados, 15 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.
+- Laboratorio y soluciones ejecutados; ocho figuras y comparación con PyTorch en CPU.
+- Actualización puntual de navegación y progreso con respaldo externo; clases 01–09 preservadas.
+- Compilación HTML y publicación de GitHub Pages pendientes.
+
 ## Clase 09 — Cálculo diferencial y vectorial
 
 - Teoría extendida: 24 apartados, 15 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.
