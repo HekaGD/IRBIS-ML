@@ -206,6 +206,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-15/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-16/teoria.md
+      title: Clase 16 · Ley de los grandes números y teorema central del límite
+      children:
+      - file: modulos/fundamentos/clase-16/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-16/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-16/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-16/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-16/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

@@ -7,4 +7,4 @@ No resumir una clase universitaria para ahorrar espacio en el chat. Conservar ex
 
 Desde Clase 15: exportar las figuras didácticas de los laboratorios a una carpeta `figuras` dentro de cada clase, referenciarlas en la teoría mediante rutas relativas y verificar que el instalador las incluya. Mantener figuras accesibles sin ejecutar notebooks. Si se incluyen recursos interactivos, distinguir visualización en el sitio de uso local.
 
-Próximo encargo: Módulo I, Unidad 5, Clase 16: ley de los grandes números y teorema central del límite. Utilizar Deisenroth cap. 6 y complementos de Casella y Berger y Ahn; mantener el estándar universitario extendido, preservar las clases 01–15 y no presumir aprobación.
+Próximo encargo: Módulo I, Unidad 5, Clase 17: estimación estadística, máxima verosimilitud y MAP. Utilizar Casella y Berger, capítulos 7 y 10, Deisenroth y Bishop como complementos; mantener el estándar universitario extendido e ilustrado, preservar las clases 01–16 y no presumir aprobación.

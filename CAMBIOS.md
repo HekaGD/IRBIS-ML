@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 16 — Ley de los grandes números y teorema central del límite
+
+- Teoría ilustrada: 23 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras de los laboratorios incorporadas a la teoría; evaluación sobre 20.
+- Índices y progreso actualizados sin modificar clases 01–15.
+- Material disponible no implica aprobación. Publicación pendiente.
+
 ## Clase 15 — Distribuciones multivariadas, esperanza y covarianza
 
 - Teoría ilustrada: 23 apartados, 16 ejemplos resueltos, seis laboratorios, diez ejercicios y evaluación sobre 20.

@@ -12,7 +12,7 @@
 
 ## Estado
 
-Clases 01–15 disponibles. Clase 16 (ley de los grandes números y teorema central del límite) pendiente. Las demás unidades se desarrollarán progresivamente.
+Clases 01–16 disponibles. Clase 17 (estimación estadística, máxima verosimilitud y MAP) pendiente. Las demás unidades se desarrollarán progresivamente.
 
 - [Clase 01: introducción a la IA](clase-01/teoria.md)
 - [Clase 02: Python](clase-02/teoria.md)
@@ -29,3 +29,4 @@ Clases 01–15 disponibles. Clase 16 (ley de los grandes números y teorema cent
 - [Clase 13: fundamentos de probabilidad y teorema de Bayes](clase-13/teoria.md)
 - [Clase 14: variables aleatorias y distribuciones de probabilidad](clase-14/teoria.md)
 - [Clase 15: distribuciones multivariadas, esperanza y covarianza](clase-15/teoria.md)
+- [Clase 16: ley de los grandes números y teorema central del límite](clase-16/teoria.md)

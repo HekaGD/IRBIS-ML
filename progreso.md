@@ -17,12 +17,13 @@
 | 13. Fundamentos de probabilidad y teorema de Bayes | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 14. Variables aleatorias y distribuciones de probabilidad | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 15. Distribuciones multivariadas, esperanza y covarianza | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 16. Ley de los grandes números y teorema central del límite | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo I, Unidad 5, Clase 16: ley de los grandes números y teorema central del límite. Fuente principal: Deisenroth et al., cap. 6; complementos de Casella y Berger y Ahn. El material disponible no equivale a una clase aprobada.
+Módulo I, Unidad 5, Clase 17: estimación estadística, máxima verosimilitud y MAP. Fuente principal: Casella y Berger, capítulos 7 y 10; complementos de Deisenroth et al. y Bishop. El material disponible no equivale a una clase aprobada.
 
 ## Cómo retomar el curso
 
