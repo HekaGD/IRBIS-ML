@@ -22,12 +22,13 @@
 | 18. Intervalos de confianza y contrastes de hipótesis | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 19. Inferencia bayesiana | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 20. Teoría de la información, entropía y divergencia KL | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 21. Regresión lineal simple y múltiple | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 6, Clase 21: regresión lineal simple y múltiple. Lecturas orientativas: Deisenroth, cap. 9, y Bishop, cap. 3. Módulo I: material de las clases 01–20 disponible; aprobación pendiente de los resultados personales.
+Módulo II, Unidad 6, Clase 22: regresión polinomial, funciones de base y regularización Ridge y Lasso. Lecturas orientativas: Deisenroth §9.2 y Bishop §§3.1–3.2.
 
 ## Cómo retomar el curso
 

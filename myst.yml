@@ -273,6 +273,20 @@ project:
         title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
+    children:
+    - file: modulos/machine-learning/clase-21/teoria.md
+      title: Clase 21 · Regresión lineal simple y múltiple
+      children:
+      - file: modulos/machine-learning/clase-21/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/machine-learning/clase-21/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/machine-learning/clase-21/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/machine-learning/clase-21/evaluacion.md
+        title: Evaluación
+      - file: modulos/machine-learning/clase-21/referencias.md
+        title: Referencias
   - file: modulos/deep-learning/index.md
     title: III. Deep Learning
   - file: modulos/ia-avanzada/index.md

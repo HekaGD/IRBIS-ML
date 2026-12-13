@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 21 — Regresión lineal simple y múltiple
+
+- Inicio del Módulo II, Unidad 6: regresión.
+- Teoría ilustrada: 23 apartados, 16 ejemplos resueltos, seis laboratorios y diez ejercicios.
+- Ocho figuras de los laboratorios incorporadas a la teoría; evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–20.
+
 ## Clase 20 — Teoría de la información, entropía y divergencia KL
 
 - Teoría ilustrada: 23 apartados, 16 ejemplos resueltos, seis laboratorios y diez ejercicios.

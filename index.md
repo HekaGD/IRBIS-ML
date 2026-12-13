@@ -32,6 +32,10 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 19: inferencia bayesiana](modulos/fundamentos/clase-19/teoria.md).
 - [Clase 20: teoría de la información, entropía y divergencia KL](modulos/fundamentos/clase-20/teoria.md).
 
+### Módulo II · Machine Learning clásico
+
+- [Clase 21: regresión lineal simple y múltiple](modulos/machine-learning/clase-21/teoria.md).
+
 ## Metodología
 
 Concepto → deducción → cálculo a mano → implementación desde cero → biblioteca científica → aplicación física → evaluación. Cada clase incluye teoría, cuaderno ejecutable, ejercicios y soluciones separadas.
