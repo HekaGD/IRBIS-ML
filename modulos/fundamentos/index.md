@@ -12,7 +12,7 @@
 
 ## Estado
 
-Clases 01–07 disponibles. Clase 08 (descomposiciones matriciales y SVD) pendiente. Las demás unidades se desarrollarán progresivamente.
+Clases 01–08 disponibles. Clase 09 (cálculo diferencial y vectorial) pendiente. Las demás unidades se desarrollarán progresivamente.
 
 - [Clase 01: introducción a la IA](clase-01/teoria.md)
 - [Clase 02: Python](clase-02/teoria.md)
@@ -21,3 +21,4 @@ Clases 01–07 disponibles. Clase 08 (descomposiciones matriciales y SVD) pendie
 - [Clase 05: fundamentos de álgebra lineal](clase-05/teoria.md)
 - [Clase 06: geometría y transformaciones lineales](clase-06/teoria.md)
 - [Clase 07: autovalores, autovectores y diagonalización](clase-07/teoria.md)
+- [Clase 08: descomposiciones matriciales y SVD](clase-08/teoria.md)

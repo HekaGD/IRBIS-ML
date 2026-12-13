@@ -18,6 +18,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 05: fundamentos de álgebra lineal](modulos/fundamentos/clase-05/teoria.md).
 - [Clase 06: geometría y transformaciones lineales](modulos/fundamentos/clase-06/teoria.md).
 - [Clase 07: autovalores, autovectores y diagonalización](modulos/fundamentos/clase-07/teoria.md).
+- [Clase 08: descomposiciones matriciales y SVD](modulos/fundamentos/clase-08/teoria.md).
 
 ## Metodología
 

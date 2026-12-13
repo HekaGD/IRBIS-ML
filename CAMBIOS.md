@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 08 — Descomposiciones matriciales y SVD
+
+- Teoría extendida (24 apartados, doce ejemplos resueltos), seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.
+- Laboratorio y soluciones ejecutados; nueve figuras con paneles comparativos.
+- Actualización puntual de navegación, portada y seguimiento, con respaldo externo; clases 01–07 preservadas.
+- Compilación HTML y publicación de GitHub Pages pendientes.
+
 ## Clase 07 — Autovalores, autovectores y diagonalización
 
 - Teoría extendida (23 apartados, doce ejemplos resueltos), seis bloques de laboratorio, diez ejercicios, evaluación sobre 20 y referencias.

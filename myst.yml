@@ -102,6 +102,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-07/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-08/teoria.md
+      title: Clase 08 · Descomposiciones matriciales y SVD
+      children:
+      - file: modulos/fundamentos/clase-08/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-08/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-08/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-08/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-08/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md
