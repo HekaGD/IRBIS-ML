@@ -12,10 +12,11 @@
 
 ## Estado
 
-Clases 01–05 disponibles. Clase 06 (geometría y transformaciones lineales) pendiente. Las demás unidades se desarrollarán progresivamente.
+Clases 01–06 disponibles. Clase 07 (autovalores, autovectores y diagonalización) pendiente. Las demás unidades se desarrollarán progresivamente.
 
 - [Clase 01: introducción a la IA](clase-01/teoria.md)
 - [Clase 02: Python](clase-02/teoria.md)
 - [Clase 03: computación científica con NumPy](clase-03/teoria.md)
 - [Clase 04: tratamiento de datos científicos](clase-04/teoria.md)
 - [Clase 05: fundamentos de álgebra lineal](clase-05/teoria.md)
+- [Clase 06: geometría y transformaciones lineales](clase-06/teoria.md)

@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 06 — Geometría y transformaciones lineales
+
+- Teoría extendida (24 apartados, doce ejemplos resueltos), seis bloques de laboratorio, diez ejercicios, evaluación sobre 20 y referencias.
+- Laboratorio y soluciones ejecutados; diez figuras en el laboratorio.
+- Actualización puntual de navegación, portada y seguimiento, con respaldo externo; clases 01–05 preservadas.
+- Compilación HTML y publicación de GitHub Pages pendientes.
+
 ## Clase 05 — Fundamentos de álgebra lineal
 
 - Seis archivos de clase: teoría universitaria extendida, laboratorio, ejercicios, soluciones, evaluación y referencias.

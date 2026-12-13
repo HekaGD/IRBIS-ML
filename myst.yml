@@ -76,6 +76,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-05/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-06/teoria.md
+      title: Clase 06 · Geometría y transformaciones lineales
+      children:
+      - file: modulos/fundamentos/clase-06/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-06/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-06/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-06/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-06/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

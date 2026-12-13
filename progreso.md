@@ -7,13 +7,15 @@
 | 03. Computación científica con NumPy | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 04. Tratamiento de datos científicos | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 05. Álgebra lineal: sistemas, espacios vectoriales y bases | Disponible | Pendiente de registrar | Pendiente de registrar |
-| 06. Geometría y transformaciones lineales | Por redactar | — | — |
+| 06. Geometría y transformaciones lineales | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 07. Autovalores, autovectores y diagonalización | Por redactar | — | — |
+| 08. Descomposiciones matriciales y SVD | Por redactar | — | — |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo I, Unidad 3, Clase 06: geometría y transformaciones lineales (aplicaciones lineales, cambios de base, productos internos, normas, ortogonalidad y proyecciones). Fuente principal: Deisenroth et al., §§2.7 y cap. 3. Los autovalores y las descomposiciones se desarrollarán posteriormente con la extensión necesaria. El material disponible no equivale a una clase aprobada.
+Módulo I, Unidad 3, Clase 07: autovalores, autovectores, diagonalización y modos normales. Fuente principal: Deisenroth et al., capítulo 4 (determinante, autovalores y diagonalización). Clase 08 continuará con descomposiciones matriciales y SVD. Las clases 07–08 amplían la Unidad 3 sin cambiar todavía las 35 unidades del plan general. El material disponible no equivale a una clase aprobada.
 
 ## Cómo retomar el curso
 
