@@ -4,13 +4,14 @@
 |---|---|---|---|
 | 01. Introducción a la IA | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 02. Python | Disponible | Pendiente de registrar | Pendiente de registrar |
-| 03. Computación científica con NumPy | Por redactar | — | — |
+| 03. Computación científica con NumPy | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 04. Tratamiento de datos científicos | Por redactar | — | — |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo I, Unidad 2, Clase 03: NumPy; escalares, vectores, matrices, tensores, shape, slicing, reshape, transposición, broadcasting, vectorización, productos, normas y aleatoriedad. Fuentes: Zhang cap. 2, Deisenroth cap. 2, Ananthaswamy cap. 2.
+Módulo I, Unidad 2, Clase 04 (propuesta de continuación): tratamiento de datos científicos con Pandas, SciPy y Matplotlib; limpieza, datos faltantes, lectura CSV, visualización, escalamiento y nociones de métodos numéricos. Fuentes orientativas: Bhatia caps. 3–4, Zhang §2.2 y §2.4.2.
 
 ## Cómo retomar el curso
 

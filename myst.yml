@@ -37,6 +37,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-02/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-03/teoria.md
+      title: Clase 03 · Computación científica con NumPy
+      children:
+      - file: modulos/fundamentos/clase-03/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-03/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-03/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-03/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-03/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

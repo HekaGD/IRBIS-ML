@@ -12,6 +12,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Bibliografía](bibliografia.md): 18 fuentes de la biblioteca de IRBIS ML.
 - [Clase 01: introducción](modulos/fundamentos/clase-01/teoria.md).
 - [Clase 02: fundamentos de Python](modulos/fundamentos/clase-02/teoria.md).
+- [Clase 03: computación científica con NumPy](modulos/fundamentos/clase-03/teoria.md).
 
 ## Metodología
 

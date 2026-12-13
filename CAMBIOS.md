@@ -1,5 +1,13 @@
 # Registro de cambios
 
+## Clase 03 — Computación científica con NumPy
+
+- Se añadieron seis archivos: teoría, laboratorio, ejercicios, soluciones, evaluación y referencias.
+- Índice MyST, portada, Módulo I, progreso, README e instrucciones IA actualizados; no se cambian las clases anteriores ni el flujo de publicación.
+- Los notebooks de laboratorio y soluciones se ejecutaron correctamente con NumPy 2.3.5 y Matplotlib 3.10.8. Se guardaron cinco y una figuras, respectivamente. El cuaderno de ejercicios contiene tareas sin resolver de forma intencional.
+- Datos sintéticos, comprobaciones de conservación de energía, estimación de gravedad y benchmark local. Las notas del estudiante siguen pendientes.
+- Se comprobó la estructura, los enlaces y la sintaxis con `scripts/verificar.py`; la compilación HTML completa queda pendiente de GitHub Actions.
+
 ## 0.1 — Migración inicial
 
 - Plan original: 6 módulos, 35 unidades, 72 semanas; se integraron tres fuentes nuevas (Ahn, Schölkopf y Smola, Ananthaswamy).
