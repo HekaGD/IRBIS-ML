@@ -89,6 +89,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-06/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-07/teoria.md
+      title: Clase 07 · Autovalores, autovectores y diagonalización
+      children:
+      - file: modulos/fundamentos/clase-07/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-07/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-07/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-07/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-07/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

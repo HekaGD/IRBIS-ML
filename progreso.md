@@ -8,14 +8,14 @@
 | 04. Tratamiento de datos científicos | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 05. Álgebra lineal: sistemas, espacios vectoriales y bases | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 06. Geometría y transformaciones lineales | Disponible | Pendiente de registrar | Pendiente de registrar |
-| 07. Autovalores, autovectores y diagonalización | Por redactar | — | — |
+| 07. Autovalores, autovectores y diagonalización | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 08. Descomposiciones matriciales y SVD | Por redactar | — | — |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo I, Unidad 3, Clase 07: autovalores, autovectores, diagonalización y modos normales. Fuente principal: Deisenroth et al., capítulo 4 (determinante, autovalores y diagonalización). Clase 08 continuará con descomposiciones matriciales y SVD. Las clases 07–08 amplían la Unidad 3 sin cambiar todavía las 35 unidades del plan general. El material disponible no equivale a una clase aprobada.
+Módulo I, Unidad 3, Clase 08: descomposiciones matriciales y SVD (Cholesky, SVD, pseudoinversa, rango efectivo y aproximaciones de bajo rango). Fuente principal: Deisenroth et al., capítulo 4. Las clases 07–08 amplían la Unidad 3 sin cambiar todavía las 35 unidades del plan general. El material disponible no equivale a una clase aprobada.
 
 ## Cómo retomar el curso
 

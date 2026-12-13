@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 07 — Autovalores, autovectores y diagonalización
+
+- Teoría extendida (23 apartados, doce ejemplos resueltos), seis bloques de laboratorio, diez ejercicios, evaluación sobre 20 y referencias.
+- Laboratorio y soluciones ejecutados; trece figuras en el laboratorio.
+- Actualización puntual de navegación, portada y seguimiento, con respaldo externo; clases 01–06 preservadas.
+- Compilación HTML y publicación de GitHub Pages pendientes.
+
 ## Clase 06 — Geometría y transformaciones lineales
 
 - Teoría extendida (24 apartados, doce ejemplos resueltos), seis bloques de laboratorio, diez ejercicios, evaluación sobre 20 y referencias.
