@@ -141,6 +141,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-10/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-11/teoria.md
+      title: Clase 11 · Optimización matemática y descenso del gradiente
+      children:
+      - file: modulos/fundamentos/clase-11/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-11/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-11/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-11/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-11/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md

@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 11 — Optimización matemática y descenso del gradiente
+
+- Teoría extendida: 24 apartados, 14 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.
+- Laboratorio y soluciones ejecutados; siete figuras, varias con paneles comparativos.
+- Actualización puntual de navegación y progreso con respaldo externo; clases 01–10 preservadas.
+- Compilación HTML y publicación de GitHub Pages pendientes.
+
 ## Clase 10 — Diferenciación matricial y automática
 
 - Teoría extendida: 25 apartados, 15 ejemplos resueltos, seis laboratorios, diez ejercicios, evaluación sobre 20 y referencias.

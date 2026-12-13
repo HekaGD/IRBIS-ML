@@ -21,6 +21,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 08: descomposiciones matriciales y SVD](modulos/fundamentos/clase-08/teoria.md).
 - [Clase 09: cálculo diferencial y vectorial](modulos/fundamentos/clase-09/teoria.md).
 - [Clase 10: diferenciación matricial y automática](modulos/fundamentos/clase-10/teoria.md).
+- [Clase 11: optimización matemática y descenso del gradiente](modulos/fundamentos/clase-11/teoria.md).
 
 ## Metodología
 

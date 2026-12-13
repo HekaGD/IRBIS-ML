@@ -12,12 +12,13 @@
 | 08. Descomposiciones matriciales y SVD | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 09. Cálculo diferencial y vectorial | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 10. Diferenciación matricial y automática | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 11. Optimización matemática y descenso del gradiente | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo I, Unidad 4, Clase 11: optimización matemática y descenso del gradiente. Fuente principal: Deisenroth et al., capítulo 7; complementos de Zhang y Prince. El material disponible no equivale a una clase aprobada.
+Módulo I, Unidad 4, Clase 12: optimización avanzada y restricciones. Fuente principal: Deisenroth et al., §§7.2–7.3; complementos de Zhang y Prince. El material disponible no equivale a una clase aprobada.
 
 ## Cómo retomar el curso
 
