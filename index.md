@@ -38,6 +38,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 22: regresión polinomial, funciones de base y regularización](modulos/machine-learning/clase-22/teoria.md).
 - [Clase 23: regresión logística y clasificación probabilística](modulos/machine-learning/clase-23/teoria.md).
 - [Clase 24: clasificación generativa, Naive Bayes, LDA y QDA](modulos/machine-learning/clase-24/teoria.md).
+- [Clase 25: k vecinos más próximos y clasificación basada en distancias](modulos/machine-learning/clase-25/teoria.md).
 
 ## Metodología
 

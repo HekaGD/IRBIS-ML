@@ -326,6 +326,19 @@ project:
         title: Evaluación
       - file: modulos/machine-learning/clase-24/referencias.md
         title: Referencias
+    - file: modulos/machine-learning/clase-25/teoria.md
+      title: Clase 25 · K vecinos más próximos y clasificación basada en distancias
+      children:
+      - file: modulos/machine-learning/clase-25/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/machine-learning/clase-25/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/machine-learning/clase-25/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/machine-learning/clase-25/evaluacion.md
+        title: Evaluación
+      - file: modulos/machine-learning/clase-25/referencias.md
+        title: Referencias
   - file: modulos/deep-learning/index.md
     title: III. Deep Learning
   - file: modulos/ia-avanzada/index.md

@@ -26,12 +26,13 @@
 | 22. Regresión polinomial, funciones de base y regularización | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 23. Regresión logística y clasificación probabilística | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 24. Clasificación generativa, Naive Bayes, LDA y QDA | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 25. K vecinos más próximos y clasificación basada en distancias | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 7, Clase 25: k vecinos más próximos y clasificación basada en distancias. Lecturas orientativas: Bhatia §9.10 y Bishop §2.5.
+Módulo II, Unidad 8, Clase 26: máquinas de vectores de soporte y margen máximo. Lecturas orientativas: Deisenroth cap. 12 y Bishop §7.1.
 
 ## Cómo retomar el curso
 
