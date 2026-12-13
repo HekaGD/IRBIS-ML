@@ -27,6 +27,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 14: variables aleatorias y distribuciones de probabilidad](modulos/fundamentos/clase-14/teoria.md).
 - [Clase 15: distribuciones multivariadas, esperanza y covarianza](modulos/fundamentos/clase-15/teoria.md).
 - [Clase 16: ley de los grandes números y teorema central del límite](modulos/fundamentos/clase-16/teoria.md).
+- [Clase 17: estimación estadística, máxima verosimilitud y MAP](modulos/fundamentos/clase-17/teoria.md).
 
 ## Metodología
 

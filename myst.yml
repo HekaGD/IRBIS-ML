@@ -219,6 +219,19 @@ project:
         title: Evaluación
       - file: modulos/fundamentos/clase-16/referencias.md
         title: Referencias
+    - file: modulos/fundamentos/clase-17/teoria.md
+      title: Clase 17 · Estimación estadística, máxima verosimilitud y MAP
+      children:
+      - file: modulos/fundamentos/clase-17/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/fundamentos/clase-17/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/fundamentos/clase-17/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/fundamentos/clase-17/evaluacion.md
+        title: Evaluación
+      - file: modulos/fundamentos/clase-17/referencias.md
+        title: Referencias
   - file: modulos/machine-learning/index.md
     title: II. Machine Learning clásico
   - file: modulos/deep-learning/index.md
