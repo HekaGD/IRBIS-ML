@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 42 — Mecanismos de atención y Transformers
+
+- Unidad 18: Q/K/V, backward, escalado, máscaras, posiciones, multicabeza y arquitectura Transformer. Inicio del Módulo IV.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional en CPU.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–41.
+
 ## Clase 41 — Redes residuales (ResNet) y redes neuronales de grafos (GNN)
 
 - Unidad 17: bloques residuales, Laplacianos, GCN, mensajes y simetrías físicas. Cierre del Módulo III.

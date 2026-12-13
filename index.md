@@ -58,6 +58,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 39: Redes neuronales convolucionales (CNN): convolución, filtros y pooling](modulos/deep-learning/clase-39/teoria.md).
 - [Clase 40: Redes neuronales recurrentes: RNN, LSTM y GRU](modulos/deep-learning/clase-40/teoria.md).
 - [Clase 41: Redes residuales (ResNet) y redes neuronales de grafos (GNN)](modulos/deep-learning/clase-41/teoria.md).
+- [Clase 42: Mecanismos de atención y Transformers](modulos/ia-avanzada/clase-42/teoria.md).
 
 ## Metodología
 

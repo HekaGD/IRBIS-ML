@@ -43,12 +43,13 @@
 | 39. Redes neuronales convolucionales (CNN): convolución, filtros y pooling | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 40. Redes neuronales recurrentes: RNN, LSTM y GRU | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 41. Redes residuales (ResNet) y redes neuronales de grafos (GNN) | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 42. Mecanismos de atención y Transformers | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo IV, Unidad 18, Clase 42: Atención y Transformers. Lecturas orientativas: Prince cap. 12; Zhang cap. 11.
+Módulo IV, Unidad 19, Clase 43: LLM y aplicaciones: tokenización, preentrenamiento y RAG. Lecturas orientativas: Prince §§12.5–12.8; Zhang §11.9; documentación técnica complementaria.
 
 ## Cómo retomar el curso
 

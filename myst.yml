@@ -552,6 +552,20 @@ project:
         title: Referencias
   - file: modulos/ia-avanzada/index.md
     title: IV. IA avanzada y generativa
+    children:
+    - file: modulos/ia-avanzada/clase-42/teoria.md
+      title: "Clase 42 · Mecanismos de atención y Transformers"
+      children:
+      - file: modulos/ia-avanzada/clase-42/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/ia-avanzada/clase-42/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/ia-avanzada/clase-42/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/ia-avanzada/clase-42/evaluacion.md
+        title: Evaluación
+      - file: modulos/ia-avanzada/clase-42/referencias.md
+        title: Referencias
   - file: modulos/scientific-ml/index.md
     title: V. Scientific Machine Learning
   - file: modulos/sistemas/index.md

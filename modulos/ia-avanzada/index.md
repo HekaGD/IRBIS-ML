@@ -13,4 +13,6 @@
 
 ## Estado
 
-Módulo planificado; lecciones aún no redactadas.
+Clase 42 disponible. Clase 43 (LLM y aplicaciones: tokenización, preentrenamiento y RAG) pendiente. Las demás unidades conservan su planificación.
+
+- [Clase 42: Mecanismos de atención y Transformers](clase-42/teoria.md)
