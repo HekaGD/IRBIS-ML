@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 43 — LLM y aplicaciones: tokenización, preentrenamiento y RAG
+
+- Unidad 19: BPE, NLL, perplexity, decodificación, adaptación de rango bajo, recuperación y modelo causal.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional en CPU.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–42.
+
 ## Clase 42 — Mecanismos de atención y Transformers
 
 - Unidad 18: Q/K/V, backward, escalado, máscaras, posiciones, multicabeza y arquitectura Transformer. Inicio del Módulo IV.

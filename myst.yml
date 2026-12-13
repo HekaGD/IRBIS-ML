@@ -566,6 +566,19 @@ project:
         title: Evaluación
       - file: modulos/ia-avanzada/clase-42/referencias.md
         title: Referencias
+    - file: modulos/ia-avanzada/clase-43/teoria.md
+      title: "Clase 43 · LLM y aplicaciones: tokenización, preentrenamiento y RAG"
+      children:
+      - file: modulos/ia-avanzada/clase-43/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/ia-avanzada/clase-43/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/ia-avanzada/clase-43/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/ia-avanzada/clase-43/evaluacion.md
+        title: Evaluación
+      - file: modulos/ia-avanzada/clase-43/referencias.md
+        title: Referencias
   - file: modulos/scientific-ml/index.md
     title: V. Scientific Machine Learning
   - file: modulos/sistemas/index.md

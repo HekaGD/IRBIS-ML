@@ -13,6 +13,7 @@
 
 ## Estado
 
-Clase 42 disponible. Clase 43 (LLM y aplicaciones: tokenización, preentrenamiento y RAG) pendiente. Las demás unidades conservan su planificación.
+Clases 42–43 disponibles. Clase 44 (Autoencoders y modelos generativos) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 42: Mecanismos de atención y Transformers](clase-42/teoria.md)
+- [Clase 43: LLM y aplicaciones: tokenización, preentrenamiento y RAG](clase-43/teoria.md)

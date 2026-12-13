@@ -44,12 +44,13 @@
 | 40. Redes neuronales recurrentes: RNN, LSTM y GRU | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 41. Redes residuales (ResNet) y redes neuronales de grafos (GNN) | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 42. Mecanismos de atención y Transformers | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 43. LLM y aplicaciones: tokenización, preentrenamiento y RAG | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo IV, Unidad 19, Clase 43: LLM y aplicaciones: tokenización, preentrenamiento y RAG. Lecturas orientativas: Prince §§12.5–12.8; Zhang §11.9; documentación técnica complementaria.
+Módulo IV, Unidad 20, Clase 44: Autoencoders y modelos generativos. Lecturas orientativas: Prince y Bishop, modelos generativos y autoencoders; comprobar secciones en los ejemplares locales.
 
 ## Cómo retomar el curso
 
