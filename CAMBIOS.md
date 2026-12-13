@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Clase 28 — Árboles de decisión para clasificación y regresión
+
+- Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–27.
+
 ## Clase 27 — Métodos kernel y SVM no lineales
 
 - Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.

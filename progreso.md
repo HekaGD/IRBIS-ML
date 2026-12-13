@@ -29,12 +29,13 @@
 | 25. K vecinos más próximos y clasificación basada en distancias | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 26. Máquinas de vectores de soporte y margen máximo | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 27. Métodos kernel y SVM no lineales | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 28. Árboles de decisión para clasificación y regresión | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 9, Clase 28: árboles de decisión para clasificación y regresión. Lecturas orientativas: ESL §9.2 y Bhatia (árboles de decisión).
+Módulo II, Unidad 9, Clase 29: bagging y Random Forest. Lecturas orientativas: ESL §8.7 y cap. 15; Bhatia §9.8.
 
 ## Cómo retomar el curso
 
