@@ -38,12 +38,13 @@
 | 34. PCA y reducción de dimensionalidad | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 35. Evaluación y selección de modelos | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 36. Perceptrón y redes neuronales multicapa | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 37. Entrenamiento de redes neuronales y backpropagation | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo III, Unidad 13, Clase 37: Entrenamiento de redes neuronales y backpropagation. Lecturas orientativas: Prince caps. 5–7; Zhang §5.3.
+Módulo III, Unidad 14, Clase 38: Generalización, regularización, inicialización y normalización. Lecturas orientativas: Prince caps. 7–9; Zhang §5.4 y cap. 6.
 
 ## Cómo retomar el curso
 

@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 37 — Entrenamiento de redes neuronales y backpropagation
+
+- Unidad 13: derivación matricial, pérdidas, minibatches, optimizadores y gradcheck.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–36.
+
 ## Clase 36 — Perceptrón y redes neuronales multicapa
 
 - Inicio del Módulo III, Unidad 12.

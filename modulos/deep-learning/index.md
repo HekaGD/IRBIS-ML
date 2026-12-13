@@ -13,6 +13,7 @@
 
 ## Estado
 
-Clase 36 disponible. Clase 37 (Entrenamiento de redes neuronales y backpropagation) pendiente. Las demás unidades conservan su planificación.
+Clases 36–37 disponibles. Clase 38 (Generalización, regularización, inicialización y normalización) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 36: Perceptrón y redes neuronales multicapa](clase-36/teoria.md)
+- [Clase 37: Entrenamiento de redes neuronales y backpropagation](clase-37/teoria.md)

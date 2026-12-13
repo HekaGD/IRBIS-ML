@@ -53,6 +53,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 ### Módulo III · Deep Learning
 
 - [Clase 36: Perceptrón y redes neuronales multicapa](modulos/deep-learning/clase-36/teoria.md).
+- [Clase 37: Entrenamiento de redes neuronales y backpropagation](modulos/deep-learning/clase-37/teoria.md).
 
 ## Metodología
 
