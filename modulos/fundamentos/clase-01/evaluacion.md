@@ -77,3 +77,15 @@ Marca una alternativa por pregunta (1 punto). Resuelve sin consultar soluciones.
 ## Parte B: 10 puntos
 
 Resuelve el [cuaderno de ejercicios](ejercicios.ipynb). Justifica ecuaciones, unidades e interpretación. Revisa la [clave y soluciones](soluciones.ipynb) al terminar. Meta: 14/20.
+
+### Criterios de corrección y retroalimentación
+
+Los problemas 1, 2 y 3 valen 3, 4 y 3 puntos respectivamente; los problemas 4–8 son práctica adicional sin nota. El cuaderno de ejercicios detalla el reparto de puntos. Para obtener el puntaje completo debes justificar la función de pérdida, mostrar las sustituciones numéricas, indicar unidades y explicar las limitaciones de cada predicción. La calificación conceptual es de un punto por respuesta correcta, sin descuento por error. Consulta la clave razonada al final del cuaderno de soluciones.
+
+| Calificación | Orientación |
+|---|---|
+| 18–20 | Dominio sólido; avanza y revisa las dudas pendientes. |
+| 14–17 | Meta alcanzada; refuerza los apartados con errores. |
+| 0–13 | Repite los ejercicios de formulación, ajuste y validación antes de avanzar. |
+
+Anota en tu registro privado los resultados, dificultades, tiempo de estudio y la fecha en que completaste el laboratorio. No registres una clase como aprobada solo porque el material ya esté publicado.
