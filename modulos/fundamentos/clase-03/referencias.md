@@ -19,3 +19,12 @@ Lectura opcional: Zhang §2.6 (probabilidad) para anticipar el tratamiento de la
 - [NumPy: álgebra lineal](https://numpy.org/doc/stable/reference/routines.linalg.html)
 
 El capítulo de Zhang de la edición consultada utiliza PyTorch; esta lección adapta las operaciones al API de NumPy. Las derivaciones de energía y gravedad, los ejercicios, benchmarks y conjuntos sintéticos son elaboraciones didácticas originales. Las referencias de API se ofrecen como consulta adicional; no se reproducen capítulos de los libros ni se adjuntan PDF protegidos. Los datos sintéticos no deben presentarse como resultados experimentales.
+
+## Ruta de lectura de la edición extendida
+
+1. Zhang §§2.1.1–2.1.6: creación, slicing, operaciones, broadcasting y memoria. Contrasta el código PyTorch del texto con la implementación NumPy de la clase.
+2. Zhang §§2.3.1–2.3.11: escalares, vectores, matrices, arreglos, reducciones, productos y normas. Haz los cálculos de forma antes de ejecutar las celdas.
+3. Deisenroth §2.2 y §§3.1–3.3: convenciones matriciales, normas, producto interno y distancia.
+4. Ananthaswamy cap. 2, PDF pp. 35–48: intuición del producto escalar y conexión con el perceptrón.
+
+Las ampliaciones sobre IEEE 754, strides, estabilidad de la resta de raíces, proyección, centro de masa, Monte Carlo, forma cuadrática de la pérdida y cómputo por bloques son desarrollos originales del curso. La deducción estadística presupone ruido independiente, media cero y varianza constante; no sustituye la inferencia formal de la Unidad 5.

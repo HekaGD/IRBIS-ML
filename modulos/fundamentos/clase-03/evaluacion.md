@@ -29,3 +29,11 @@ Resuelve los cuatro problemas del [cuaderno de ejercicios](ejercicios.ipynb). In
 | 4. Estimación de gravedad | 3 | Pérdida, ajuste continuo/discreto, prueba independiente e interpretación. |
 
 Registra por separado la nota conceptual y práctica. [Soluciones y clave justificada](soluciones.ipynb). El material publicado no implica que la evaluación haya sido aprobada.
+
+## Profundización (sin modificar los 20 puntos)
+
+Resuelve además los problemas 5–8 del cuaderno: precisión y strides; proyección y modelos lineales; centro de masa; y pérdida cuadrática sin matriz completa. Consulta las soluciones solamente al finalizar.
+
+## Proyecto integrador
+
+Sigue el proyecto de cinco partículas descrito en [teoría](teoria.md). Entrega supuestos, unidades, tabla de formas, derivaciones, código, aserciones, gráficas con ejes etiquetados e interpretación. Usa los resultados del proyecto como retroalimentación formativa; la nota de esta evaluación mantiene 10 puntos conceptuales y 10 prácticos.
