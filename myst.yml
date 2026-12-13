@@ -352,6 +352,19 @@ project:
         title: Evaluación
       - file: modulos/machine-learning/clase-26/referencias.md
         title: Referencias
+    - file: modulos/machine-learning/clase-27/teoria.md
+      title: Clase 27 · Métodos kernel y SVM no lineales
+      children:
+      - file: modulos/machine-learning/clase-27/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/machine-learning/clase-27/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/machine-learning/clase-27/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/machine-learning/clase-27/evaluacion.md
+        title: Evaluación
+      - file: modulos/machine-learning/clase-27/referencias.md
+        title: Referencias
   - file: modulos/deep-learning/index.md
     title: III. Deep Learning
   - file: modulos/ia-avanzada/index.md

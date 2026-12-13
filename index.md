@@ -40,6 +40,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 24: clasificación generativa, Naive Bayes, LDA y QDA](modulos/machine-learning/clase-24/teoria.md).
 - [Clase 25: k vecinos más próximos y clasificación basada en distancias](modulos/machine-learning/clase-25/teoria.md).
 - [Clase 26: máquinas de vectores de soporte y margen máximo](modulos/machine-learning/clase-26/teoria.md).
+- [Clase 27: métodos kernel y SVM no lineales](modulos/machine-learning/clase-27/teoria.md).
 
 ## Metodología
 

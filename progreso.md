@@ -28,12 +28,13 @@
 | 24. Clasificación generativa, Naive Bayes, LDA y QDA | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 25. K vecinos más próximos y clasificación basada en distancias | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 26. Máquinas de vectores de soporte y margen máximo | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 27. Métodos kernel y SVM no lineales | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 8, Clase 27: métodos kernel y SVM no lineales. Lecturas orientativas: Deisenroth §12.4 y Schölkopf y Smola cap. 2.
+Módulo II, Unidad 9, Clase 28: árboles de decisión para clasificación y regresión. Lecturas orientativas: ESL §9.2 y Bhatia (árboles de decisión).
 
 ## Cómo retomar el curso
 

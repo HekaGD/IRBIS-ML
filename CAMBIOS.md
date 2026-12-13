@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Clase 27 — Métodos kernel y SVM no lineales
+
+- Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–26.
+
 ## Clase 26 — Máquinas de vectores de soporte y margen máximo
 
 - Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
