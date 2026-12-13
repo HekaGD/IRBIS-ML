@@ -7,4 +7,4 @@ No resumir una clase universitaria para ahorrar espacio en el chat. Conservar ex
 
 Desde Clase 15: exportar las figuras didácticas de los laboratorios a una carpeta `figuras` dentro de cada clase, referenciarlas en la teoría mediante rutas relativas y verificar que el instalador las incluya. Mantener figuras accesibles sin ejecutar notebooks. Si se incluyen recursos interactivos, distinguir visualización en el sitio de uso local.
 
-Próximo encargo: Módulo II, Unidad 11, Clase 35: Evaluación y selección de modelos. Consultar ESL cap. 7 y Bhatia; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo II se guardan bajo modulos/machine-learning/, preservar clases 01–34 y no presumir aprobación.
+Próximo encargo: Módulo III, Unidad 12, Clase 36: Perceptrón y redes neuronales multicapa. Consultar Prince caps. 2–4 y Zhang caps. 4–5; mantener el estándar universitario extendido e ilustrado. Las clases del Módulo III se guardan bajo modulos/deep-learning/, preservar clases 01–35 y no presumir aprobación.

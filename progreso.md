@@ -36,12 +36,13 @@
 | 32. DBSCAN y agrupamiento jerárquico | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 33. Mezclas gaussianas y algoritmo EM | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 34. PCA y reducción de dimensionalidad | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 35. Evaluación y selección de modelos | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo II, Unidad 11, Clase 35: Evaluación y selección de modelos. Lecturas orientativas: ESL cap. 7; Bhatia.
+Módulo III, Unidad 12, Clase 36: Perceptrón y redes neuronales multicapa. Lecturas orientativas: Prince caps. 2–4; Zhang caps. 4–5.
 
 ## Cómo retomar el curso
 

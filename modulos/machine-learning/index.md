@@ -13,7 +13,7 @@
 
 ## Estado
 
-Clases 21–34 disponibles. Clase 35 (Evaluación y selección de modelos) pendiente. Las demás unidades conservan su planificación.
+Clases 21–35 disponibles. Material del Módulo II completo; la aprobación depende del progreso personal. Próxima etapa: Módulo III, Deep Learning.
 
 - [Clase 21: regresión lineal simple y múltiple](clase-21/teoria.md)
 - [Clase 22: regresión polinomial, funciones de base y regularización](clase-22/teoria.md)
@@ -29,3 +29,4 @@ Clases 21–34 disponibles. Clase 35 (Evaluación y selección de modelos) pendi
 - [Clase 32: DBSCAN y agrupamiento jerárquico](clase-32/teoria.md)
 - [Clase 33: Mezclas gaussianas y algoritmo EM](clase-33/teoria.md)
 - [Clase 34: PCA y reducción de dimensionalidad](clase-34/teoria.md)
+- [Clase 35: Evaluación y selección de modelos](clase-35/teoria.md)

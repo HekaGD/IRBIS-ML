@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Clase 35 — Evaluación y selección de modelos
+
+- Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
+- Ocho figuras incorporadas, evaluación sobre 20 y proyecto adicional.
+- Material del Módulo II completo; índices y progreso actualizados sin modificar clases 01–34.
+
 ## Clase 34 — PCA y reducción de dimensionalidad
 
 - Teoría ilustrada: 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios.
