@@ -14,4 +14,4 @@ py -3.12 -m venv .venv
 
 Si usas el ejecutable `jupyter-book` directamente, la alternativa es `.\.venv\Scripts\jupyter-book.exe start`. Abre la dirección indicada en la terminal. Detén con Ctrl+C.
 
-Este paquete contiene apuntes originales y referencias, no los libros completos. Las clases 01–20 (Módulo I), 21–35 (Módulo II, Unidades 6–11) y 36–39 (Módulo III, Unidades 12–15) están redactadas; el resto es un plan de trabajo. La disponibilidad de material no implica aprobación. El flujo de publicación necesita una cuenta de GitHub y autorización del propietario.
+Este paquete contiene apuntes originales y referencias, no los libros completos. Las clases 01–20 (Módulo I), 21–35 (Módulo II, Unidades 6–11) y 36–40 (Módulo III, Unidades 12–16) están redactadas; el resto es un plan de trabajo. La disponibilidad de material no implica aprobación. El flujo de publicación necesita una cuenta de GitHub y autorización del propietario.

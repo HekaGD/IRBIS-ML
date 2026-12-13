@@ -41,12 +41,13 @@
 | 37. Entrenamiento de redes neuronales y backpropagation | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 38. Generalización, regularización, inicialización y normalización | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 39. Redes neuronales convolucionales (CNN): convolución, filtros y pooling | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 40. Redes neuronales recurrentes: RNN, LSTM y GRU | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo III, Unidad 16, Clase 40: Redes neuronales recurrentes: RNN, LSTM y GRU. Lecturas orientativas: Prince cap. 12; Zhang caps. 9–10.
+Módulo III, Unidad 17, Clase 41: Redes residuales (ResNet) y redes neuronales de grafos (GNN). Lecturas orientativas: Prince caps. 11 y 13.
 
 ## Cómo retomar el curso
 

@@ -13,9 +13,10 @@
 
 ## Estado
 
-Clases 36–39 disponibles. Clase 40 (Redes neuronales recurrentes: RNN, LSTM y GRU) pendiente. Las demás unidades conservan su planificación.
+Clases 36–40 disponibles. Clase 41 (Redes residuales (ResNet) y redes neuronales de grafos (GNN)) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 36: Perceptrón y redes neuronales multicapa](clase-36/teoria.md)
 - [Clase 37: Entrenamiento de redes neuronales y backpropagation](clase-37/teoria.md)
 - [Clase 38: Generalización, regularización, inicialización y normalización](clase-38/teoria.md)
 - [Clase 39: Redes neuronales convolucionales (CNN): convolución, filtros y pooling](clase-39/teoria.md)
+- [Clase 40: Redes neuronales recurrentes: RNN, LSTM y GRU](clase-40/teoria.md)
