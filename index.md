@@ -71,6 +71,10 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 52: Problemas inversos](modulos/scientific-ml/clase-52/teoria.md).
 - [Clase 53: Aplicaciones científicas avanzadas](modulos/scientific-ml/clase-53/teoria.md).
 
+### Módulo VI · Ingeniería de IA e investigación
+
+- [Clase 54: Arquitectura de ML Systems](modulos/sistemas/clase-54/teoria.md).
+
 ## Metodología
 
 Concepto → deducción → cálculo a mano → implementación desde cero → biblioteca científica → aplicación física → evaluación. Cada clase incluye teoría, cuaderno ejecutable, ejercicios y soluciones separadas.

@@ -13,4 +13,6 @@
 
 ## Estado
 
-Módulo planificado; lecciones aún no redactadas.
+Clase 54 disponible. Clase 55 (Optimización computacional) pendiente. Las demás unidades conservan su planificación.
+
+- [Clase 54: Arquitectura de ML Systems](clase-54/teoria.md)

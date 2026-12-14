@@ -714,6 +714,20 @@ project:
         title: Referencias
   - file: modulos/sistemas/index.md
     title: VI. Ingeniería de IA e investigación
+    children:
+    - file: modulos/sistemas/clase-54/teoria.md
+      title: "Clase 54 · Arquitectura de ML Systems"
+      children:
+      - file: modulos/sistemas/clase-54/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/sistemas/clase-54/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/sistemas/clase-54/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/sistemas/clase-54/evaluacion.md
+        title: Evaluación
+      - file: modulos/sistemas/clase-54/referencias.md
+        title: Referencias
   exclude:
   - README.md
   - CAMBIOS.md

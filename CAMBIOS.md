@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 54 — Arquitectura de ML Systems
+
+- Unidad 30: ciclo de vida, CPU/GPU, aceleradores, memoria, roofline, pipeline, latencia, escalamiento y energía.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. Sin nuevas dependencias en el entorno del curso (threadpoolctl instalado con scikit-learn).
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Inicio del Módulo VI; clases 01–53 preservadas.
+
 ## Clase 53 — Aplicaciones científicas avanzadas
 
 - Unidad 29: GP, incertidumbre, optimización bayesiana, anomalías, gemelo térmico, potenciales y Rayleigh–Ritz.
