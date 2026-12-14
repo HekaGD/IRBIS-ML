@@ -13,4 +13,6 @@
 
 ## Estado
 
-Módulo planificado; lecciones aún no redactadas.
+Clase 48 disponible. Clase 49 (Physics-Informed Neural Networks (PINNs)) pendiente. Las demás unidades conservan su planificación.
+
+- [Clase 48: Física estadística y Machine Learning](clase-48/teoria.md)

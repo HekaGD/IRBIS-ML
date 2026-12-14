@@ -633,6 +633,20 @@ project:
         title: Referencias
   - file: modulos/scientific-ml/index.md
     title: V. Scientific Machine Learning
+    children:
+    - file: modulos/scientific-ml/clase-48/teoria.md
+      title: "Clase 48 · Física estadística y Machine Learning"
+      children:
+      - file: modulos/scientific-ml/clase-48/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/scientific-ml/clase-48/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/scientific-ml/clase-48/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/scientific-ml/clase-48/evaluacion.md
+        title: Evaluación
+      - file: modulos/scientific-ml/clase-48/referencias.md
+        title: Referencias
   - file: modulos/sistemas/index.md
     title: VI. Ingeniería de IA e investigación
   exclude:

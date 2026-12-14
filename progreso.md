@@ -49,12 +49,13 @@
 | 45. Modelos de difusión | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 46. Aprendizaje por refuerzo | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 47. Machine Learning probabilístico avanzado | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 48. Física estadística y Machine Learning | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo V, Unidad 24, Clase 48: Física estadística y Machine Learning. Lecturas orientativas: Rauf y Murphy; verificar secciones exactas.
+Módulo V, Unidad 25, Clase 49: Physics-Informed Neural Networks (PINNs). Lectura orientativa: Calin; verificar secciones exactas.
 
 ## Cómo retomar el curso
 

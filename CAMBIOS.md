@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 48 — Física estadística y Machine Learning
+
+- Unidad 24: Gibbs, máxima entropía, Ising, Monte Carlo, EBM y clasificación.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. Sin nuevas dependencias.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Inicio del Módulo V; clases 01–47 preservadas.
+
 ## Clase 47 — Machine Learning probabilístico avanzado
 
 - Unidad 23: redes bayesianas, HMM, VI, importancia, GP e incertidumbre jerárquica.
