@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 56 — Despliegue
+
+- Unidad 32: contrato, FastAPI, Docker, colas, Edge AI, TinyML e inferencia local.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. API en proceso verificada; Docker y hardware embebido no ejecutados.
+- Ocho figuras, servicio autocontenido, evaluación sobre 20 y proyecto adicional.
+- Clases 01–55 preservadas.
+
 ## Clase 55 — Optimización computacional
 
 - Unidad 31: precisión mixta, CUDA, cuantización, poda, bajo rango, destilación y benchmarking.

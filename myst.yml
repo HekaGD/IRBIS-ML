@@ -741,6 +741,19 @@ project:
         title: Evaluación
       - file: modulos/sistemas/clase-55/referencias.md
         title: Referencias
+    - file: modulos/sistemas/clase-56/teoria.md
+      title: "Clase 56 · Despliegue"
+      children:
+      - file: modulos/sistemas/clase-56/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/sistemas/clase-56/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/sistemas/clase-56/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/sistemas/clase-56/evaluacion.md
+        title: Evaluación
+      - file: modulos/sistemas/clase-56/referencias.md
+        title: Referencias
   exclude:
   - README.md
   - CAMBIOS.md
