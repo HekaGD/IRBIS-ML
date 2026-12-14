@@ -605,6 +605,19 @@ project:
         title: Evaluación
       - file: modulos/ia-avanzada/clase-45/referencias.md
         title: Referencias
+    - file: modulos/ia-avanzada/clase-46/teoria.md
+      title: "Clase 46 · Aprendizaje por refuerzo"
+      children:
+      - file: modulos/ia-avanzada/clase-46/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/ia-avanzada/clase-46/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/ia-avanzada/clase-46/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/ia-avanzada/clase-46/evaluacion.md
+        title: Evaluación
+      - file: modulos/ia-avanzada/clase-46/referencias.md
+        title: Referencias
   - file: modulos/scientific-ml/index.md
     title: V. Scientific Machine Learning
   - file: modulos/sistemas/index.md

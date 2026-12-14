@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 46 — Aprendizaje por refuerzo
+
+- Unidad 22: MDP, Bellman, TD, SARSA, Q-learning, DQN y gradientes de política.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional en CPU.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–45.
+
 ## Clase 45 — Modelos de difusión
 
 - Unidad 21: difusión directa, posterior, ELBO, predicción de ruido, score y DDPM.

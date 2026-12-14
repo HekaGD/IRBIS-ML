@@ -47,12 +47,13 @@
 | 43. LLM y aplicaciones: tokenización, preentrenamiento y RAG | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 44. Autoencoders y modelos generativos | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 45. Modelos de difusión | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 46. Aprendizaje por refuerzo | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo IV, Unidad 22, Clase 46: Aprendizaje por refuerzo. Lecturas orientativas: Prince, cap. 19; verificar secciones exactas.
+Módulo IV, Unidad 23, Clase 47: Machine Learning probabilístico avanzado. Lecturas orientativas: Murphy, inferencia aproximada y modelos bayesianos; verificar secciones exactas.
 
 ## Cómo retomar el curso
 
