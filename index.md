@@ -65,6 +65,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 46: Aprendizaje por refuerzo](modulos/ia-avanzada/clase-46/teoria.md).
 - [Clase 47: Machine Learning probabilístico avanzado](modulos/ia-avanzada/clase-47/teoria.md).
 - [Clase 48: Física estadística y Machine Learning](modulos/scientific-ml/clase-48/teoria.md).
+- [Clase 49: Physics-Informed Neural Networks (PINNs)](modulos/scientific-ml/clase-49/teoria.md).
 
 ## Metodología
 

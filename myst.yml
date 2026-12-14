@@ -647,6 +647,19 @@ project:
         title: Evaluación
       - file: modulos/scientific-ml/clase-48/referencias.md
         title: Referencias
+    - file: modulos/scientific-ml/clase-49/teoria.md
+      title: "Clase 49 · Physics-Informed Neural Networks (PINNs)"
+      children:
+      - file: modulos/scientific-ml/clase-49/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/scientific-ml/clase-49/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/scientific-ml/clase-49/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/scientific-ml/clase-49/evaluacion.md
+        title: Evaluación
+      - file: modulos/scientific-ml/clase-49/referencias.md
+        title: Referencias
   - file: modulos/sistemas/index.md
     title: VI. Ingeniería de IA e investigación
   exclude:

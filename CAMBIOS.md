@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 49 — Physics-Informed Neural Networks (PINNs)
+
+- Unidad 25: residuos, diferenciación automática, condiciones iniciales y de frontera, Poisson, calor y enfriamiento.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional desde Clase 38.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Clases 01–48 preservadas.
+
 ## Clase 48 — Física estadística y Machine Learning
 
 - Unidad 24: Gibbs, máxima entropía, Ising, Monte Carlo, EBM y clasificación.
