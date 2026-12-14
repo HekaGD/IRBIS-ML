@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## Clase 59 — Proyecto científico final
+
+- Unidad 35: proyecto térmico sintético, identificación, modelos físicos y neuronales, incertidumbre, despliegue y monitoreo.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. Ocho figuras, evaluación de 20 puntos y rúbrica del proyecto independiente de 100 puntos.
+- Cierre del plan de estudios en materiales; no implica aprobación. Clases 01–58 preservadas.
+
 ## Clase 58 — Metodología de investigación
 
 - Unidad 34: diseño experimental, incertidumbre, potencia, pseudorreplicación, evaluación y protocolo científico.

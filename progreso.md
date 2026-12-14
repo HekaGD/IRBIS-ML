@@ -60,12 +60,13 @@
 | 56. Despliegue | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 57. MLOps e IA responsable | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 58. Metodología de investigación | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 59. Proyecto científico final | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo VI, Unidad 35, Clase 59: Proyecto científico final. Lectura orientativa: bibliografía según el problema; verificar secciones exactas.
+Plan de estudios completado en materiales: 59 clases, 35 unidades. Próximo paso: realizar evaluaciones pendientes, desarrollar y defender el proyecto científico independiente de la Clase 59. No se presume aprobación académica.
 
 ## Cómo retomar el curso
 

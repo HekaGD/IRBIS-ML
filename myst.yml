@@ -780,6 +780,19 @@ project:
         title: Evaluación
       - file: modulos/sistemas/clase-58/referencias.md
         title: Referencias
+    - file: modulos/sistemas/clase-59/teoria.md
+      title: "Clase 59 · Proyecto científico final"
+      children:
+      - file: modulos/sistemas/clase-59/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/sistemas/clase-59/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/sistemas/clase-59/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/sistemas/clase-59/evaluacion.md
+        title: Evaluación
+      - file: modulos/sistemas/clase-59/referencias.md
+        title: Referencias
   exclude:
   - README.md
   - CAMBIOS.md
