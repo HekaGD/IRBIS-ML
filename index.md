@@ -61,6 +61,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 42: Mecanismos de atención y Transformers](modulos/ia-avanzada/clase-42/teoria.md).
 - [Clase 43: LLM y aplicaciones: tokenización, preentrenamiento y RAG](modulos/ia-avanzada/clase-43/teoria.md).
 - [Clase 44: Autoencoders y modelos generativos](modulos/ia-avanzada/clase-44/teoria.md).
+- [Clase 45: Modelos de difusión](modulos/ia-avanzada/clase-45/teoria.md).
 
 ## Metodología
 

@@ -592,6 +592,19 @@ project:
         title: Evaluación
       - file: modulos/ia-avanzada/clase-44/referencias.md
         title: Referencias
+    - file: modulos/ia-avanzada/clase-45/teoria.md
+      title: "Clase 45 · Modelos de difusión"
+      children:
+      - file: modulos/ia-avanzada/clase-45/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/ia-avanzada/clase-45/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/ia-avanzada/clase-45/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/ia-avanzada/clase-45/evaluacion.md
+        title: Evaluación
+      - file: modulos/ia-avanzada/clase-45/referencias.md
+        title: Referencias
   - file: modulos/scientific-ml/index.md
     title: V. Scientific Machine Learning
   - file: modulos/sistemas/index.md

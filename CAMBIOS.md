@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 45 — Modelos de difusión
+
+- Unidad 21: difusión directa, posterior, ELBO, predicción de ruido, score y DDPM.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional en CPU.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Índices y progreso actualizados sin modificar clases 01–44.
+
 ## Clase 44 — Autoencoders y modelos generativos
 
 - Unidad 20: AE lineal, denoising, VAE, ELBO, reparametrización y fundamentos GAN.

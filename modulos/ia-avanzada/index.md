@@ -13,8 +13,9 @@
 
 ## Estado
 
-Clases 42–44 disponibles. Clase 45 (Modelos de difusión) pendiente. Las demás unidades conservan su planificación.
+Clases 42–45 disponibles. Clase 46 (Aprendizaje por refuerzo) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 42: Mecanismos de atención y Transformers](clase-42/teoria.md)
 - [Clase 43: LLM y aplicaciones: tokenización, preentrenamiento y RAG](clase-43/teoria.md)
 - [Clase 44: Autoencoders y modelos generativos](clase-44/teoria.md)
+- [Clase 45: Modelos de difusión](clase-45/teoria.md)
