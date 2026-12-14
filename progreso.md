@@ -51,12 +51,13 @@
 | 47. Machine Learning probabilístico avanzado | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 48. Física estadística y Machine Learning | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 49. Physics-Informed Neural Networks (PINNs) | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 50. Sistemas dinámicos y Neural ODEs | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo V, Unidad 26, Clase 50: Sistemas dinámicos y Neural ODEs. Lectura orientativa: Calin; verificar secciones exactas.
+Módulo V, Unidad 27, Clase 51: Ecuaciones de física matemática. Lectura orientativa: Calin; verificar secciones exactas.
 
 ## Cómo retomar el curso
 

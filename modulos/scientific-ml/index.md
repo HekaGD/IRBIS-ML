@@ -13,7 +13,8 @@
 
 ## Estado
 
-Clases 48–49 disponibles. Clase 50 (Sistemas dinámicos y Neural ODEs) pendiente. Las demás unidades conservan su planificación.
+Clases 48–50 disponibles. Clase 51 (Ecuaciones de física matemática) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 48: Física estadística y Machine Learning](clase-48/teoria.md)
 - [Clase 49: Physics-Informed Neural Networks (PINNs)](clase-49/teoria.md)
+- [Clase 50: Sistemas dinámicos y Neural ODEs](clase-50/teoria.md)
