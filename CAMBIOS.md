@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 52 — Problemas inversos
+
+- Unidad 28: identificabilidad, SVD, regularización, inferencia, fuerzas e invariantes, difusividad, reconstrucción de fuentes y condiciones iniciales/frontera.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional desde Clase 38.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Clases 01–51 preservadas.
+
 ## Clase 51 — Ecuaciones de física matemática
 
 - Unidad 27: Laplace, Poisson, calor, onda, Schrödinger y Hamilton–Jacobi; PINNs y métodos clásicos.

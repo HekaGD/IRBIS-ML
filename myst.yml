@@ -686,6 +686,19 @@ project:
         title: Evaluación
       - file: modulos/scientific-ml/clase-51/referencias.md
         title: Referencias
+    - file: modulos/scientific-ml/clase-52/teoria.md
+      title: "Clase 52 · Problemas inversos"
+      children:
+      - file: modulos/scientific-ml/clase-52/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/scientific-ml/clase-52/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/scientific-ml/clase-52/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/scientific-ml/clase-52/evaluacion.md
+        title: Evaluación
+      - file: modulos/scientific-ml/clase-52/referencias.md
+        title: Referencias
   - file: modulos/sistemas/index.md
     title: VI. Ingeniería de IA e investigación
   exclude:

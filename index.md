@@ -68,6 +68,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 49: Physics-Informed Neural Networks (PINNs)](modulos/scientific-ml/clase-49/teoria.md).
 - [Clase 50: Sistemas dinámicos y Neural ODEs](modulos/scientific-ml/clase-50/teoria.md).
 - [Clase 51: Ecuaciones de física matemática](modulos/scientific-ml/clase-51/teoria.md).
+- [Clase 52: Problemas inversos](modulos/scientific-ml/clase-52/teoria.md).
 
 ## Metodología
 

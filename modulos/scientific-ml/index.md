@@ -13,9 +13,10 @@
 
 ## Estado
 
-Clases 48–51 disponibles. Clase 52 (Problemas inversos) pendiente. Las demás unidades conservan su planificación.
+Clases 48–52 disponibles. Clase 53 (Aplicaciones científicas avanzadas) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 48: Física estadística y Machine Learning](clase-48/teoria.md)
 - [Clase 49: Physics-Informed Neural Networks (PINNs)](clase-49/teoria.md)
 - [Clase 50: Sistemas dinámicos y Neural ODEs](clase-50/teoria.md)
 - [Clase 51: Ecuaciones de física matemática](clase-51/teoria.md)
+- [Clase 52: Problemas inversos](clase-52/teoria.md)

@@ -53,12 +53,13 @@
 | 49. Physics-Informed Neural Networks (PINNs) | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 50. Sistemas dinámicos y Neural ODEs | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 51. Ecuaciones de física matemática | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 52. Problemas inversos | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo V, Unidad 28, Clase 52: Problemas inversos. Lectura orientativa: Calin, capítulos 10–14; verificar secciones exactas.
+Módulo V, Unidad 29, Clase 53: Aplicaciones científicas avanzadas. Lectura orientativa: Calin, Rauf y Murphy; verificar secciones exactas.
 
 ## Cómo retomar el curso
 
