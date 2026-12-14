@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 53 — Aplicaciones científicas avanzadas
+
+- Unidad 29: GP, incertidumbre, optimización bayesiana, anomalías, gemelo térmico, potenciales y Rayleigh–Ritz.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. Sin nuevas dependencias.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Cierre del Módulo V; clases 01–52 preservadas.
+
 ## Clase 52 — Problemas inversos
 
 - Unidad 28: identificabilidad, SVD, regularización, inferencia, fuerzas e invariantes, difusividad, reconstrucción de fuentes y condiciones iniciales/frontera.

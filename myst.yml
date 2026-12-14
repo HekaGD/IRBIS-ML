@@ -699,6 +699,19 @@ project:
         title: Evaluación
       - file: modulos/scientific-ml/clase-52/referencias.md
         title: Referencias
+    - file: modulos/scientific-ml/clase-53/teoria.md
+      title: "Clase 53 · Aplicaciones científicas avanzadas"
+      children:
+      - file: modulos/scientific-ml/clase-53/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/scientific-ml/clase-53/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/scientific-ml/clase-53/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/scientific-ml/clase-53/evaluacion.md
+        title: Evaluación
+      - file: modulos/scientific-ml/clase-53/referencias.md
+        title: Referencias
   - file: modulos/sistemas/index.md
     title: VI. Ingeniería de IA e investigación
   exclude:
