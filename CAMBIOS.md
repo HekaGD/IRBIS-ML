@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 57 — MLOps e IA responsable
+
+- Unidad 33: linaje, paridad, CI/CD, monitoreo, deriva, equidad, privacidad diferencial y gobernanza.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. Datos sintéticos, ejecución CPU.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Clases 01–56 preservadas.
+
 ## Clase 56 — Despliegue
 
 - Unidad 32: contrato, FastAPI, Docker, colas, Edge AI, TinyML e inferencia local.

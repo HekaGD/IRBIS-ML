@@ -754,6 +754,19 @@ project:
         title: Evaluación
       - file: modulos/sistemas/clase-56/referencias.md
         title: Referencias
+    - file: modulos/sistemas/clase-57/teoria.md
+      title: "Clase 57 · MLOps e IA responsable"
+      children:
+      - file: modulos/sistemas/clase-57/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/sistemas/clase-57/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/sistemas/clase-57/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/sistemas/clase-57/evaluacion.md
+        title: Evaluación
+      - file: modulos/sistemas/clase-57/referencias.md
+        title: Referencias
   exclude:
   - README.md
   - CAMBIOS.md
