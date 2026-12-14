@@ -673,6 +673,19 @@ project:
         title: Evaluación
       - file: modulos/scientific-ml/clase-50/referencias.md
         title: Referencias
+    - file: modulos/scientific-ml/clase-51/teoria.md
+      title: "Clase 51 · Ecuaciones de física matemática"
+      children:
+      - file: modulos/scientific-ml/clase-51/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/scientific-ml/clase-51/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/scientific-ml/clase-51/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/scientific-ml/clase-51/evaluacion.md
+        title: Evaluación
+      - file: modulos/scientific-ml/clase-51/referencias.md
+        title: Referencias
   - file: modulos/sistemas/index.md
     title: VI. Ingeniería de IA e investigación
   exclude:

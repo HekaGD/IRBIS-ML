@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 51 — Ecuaciones de física matemática
+
+- Unidad 27: Laplace, Poisson, calor, onda, Schrödinger y Hamilton–Jacobi; PINNs y métodos clásicos.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional desde Clase 38.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Clases 01–50 preservadas.
+
 ## Clase 50 — Sistemas dinámicos y Neural ODEs
 
 - Unidad 26: campos, flujos, integración, sensibilidades, adjunto, Neural ODEs, HNN y LNN.
