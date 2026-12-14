@@ -59,12 +59,13 @@
 | 55. Optimización computacional | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 56. Despliegue | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 57. MLOps e IA responsable | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 58. Metodología de investigación | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo VI, Unidad 34, Clase 58: Metodología de investigación. Lectura orientativa: Rauf y bibliografía metodológica; verificar secciones exactas.
+Módulo VI, Unidad 35, Clase 59: Proyecto científico final. Lectura orientativa: bibliografía según el problema; verificar secciones exactas.
 
 ## Cómo retomar el curso
 

@@ -77,6 +77,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 55: Optimización computacional](modulos/sistemas/clase-55/teoria.md).
 - [Clase 56: Despliegue](modulos/sistemas/clase-56/teoria.md).
 - [Clase 57: MLOps e IA responsable](modulos/sistemas/clase-57/teoria.md).
+- [Clase 58: Metodología de investigación](modulos/sistemas/clase-58/teoria.md).
 
 ## Metodología
 

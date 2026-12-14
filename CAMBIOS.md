@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 58 — Metodología de investigación
+
+- Unidad 34: diseño experimental, incertidumbre, potencia, pseudorreplicación, evaluación y protocolo científico.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. Datos sintéticos, ejecución CPU.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Clases 01–57 preservadas.
+
 ## Clase 57 — MLOps e IA responsable
 
 - Unidad 33: linaje, paridad, CI/CD, monitoreo, deriva, equidad, privacidad diferencial y gobernanza.

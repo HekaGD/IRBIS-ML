@@ -767,6 +767,19 @@ project:
         title: Evaluación
       - file: modulos/sistemas/clase-57/referencias.md
         title: Referencias
+    - file: modulos/sistemas/clase-58/teoria.md
+      title: "Clase 58 · Metodología de investigación"
+      children:
+      - file: modulos/sistemas/clase-58/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/sistemas/clase-58/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/sistemas/clase-58/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/sistemas/clase-58/evaluacion.md
+        title: Evaluación
+      - file: modulos/sistemas/clase-58/referencias.md
+        title: Referencias
   exclude:
   - README.md
   - CAMBIOS.md

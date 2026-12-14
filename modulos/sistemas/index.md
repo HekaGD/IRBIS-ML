@@ -13,9 +13,10 @@
 
 ## Estado
 
-Clases 54–57 disponibles. Clase 58 (Metodología de investigación) pendiente. Las demás unidades conservan su planificación.
+Clases 54–58 disponibles. Clase 59 (Proyecto científico final) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 54: Arquitectura de ML Systems](clase-54/teoria.md)
 - [Clase 55: Optimización computacional](clase-55/teoria.md)
 - [Clase 56: Despliegue](clase-56/teoria.md)
 - [Clase 57: MLOps e IA responsable](clase-57/teoria.md)
+- [Clase 58: Metodología de investigación](clase-58/teoria.md)
