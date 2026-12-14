@@ -618,6 +618,19 @@ project:
         title: Evaluación
       - file: modulos/ia-avanzada/clase-46/referencias.md
         title: Referencias
+    - file: modulos/ia-avanzada/clase-47/teoria.md
+      title: "Clase 47 · Machine Learning probabilístico avanzado"
+      children:
+      - file: modulos/ia-avanzada/clase-47/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/ia-avanzada/clase-47/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/ia-avanzada/clase-47/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/ia-avanzada/clase-47/evaluacion.md
+        title: Evaluación
+      - file: modulos/ia-avanzada/clase-47/referencias.md
+        title: Referencias
   - file: modulos/scientific-ml/index.md
     title: V. Scientific Machine Learning
   - file: modulos/sistemas/index.md

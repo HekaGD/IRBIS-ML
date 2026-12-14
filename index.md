@@ -63,6 +63,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 - [Clase 44: Autoencoders y modelos generativos](modulos/ia-avanzada/clase-44/teoria.md).
 - [Clase 45: Modelos de difusión](modulos/ia-avanzada/clase-45/teoria.md).
 - [Clase 46: Aprendizaje por refuerzo](modulos/ia-avanzada/clase-46/teoria.md).
+- [Clase 47: Machine Learning probabilístico avanzado](modulos/ia-avanzada/clase-47/teoria.md).
 
 ## Metodología
 

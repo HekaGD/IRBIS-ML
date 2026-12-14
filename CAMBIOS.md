@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 47 — Machine Learning probabilístico avanzado
+
+- Unidad 23: redes bayesianas, HMM, VI, importancia, GP e incertidumbre jerárquica.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. Sin nuevas dependencias.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Cierre del Módulo IV; clases 01–46 preservadas.
+
 ## Clase 46 — Aprendizaje por refuerzo
 
 - Unidad 22: MDP, Bellman, TD, SARSA, Q-learning, DQN y gradientes de política.
