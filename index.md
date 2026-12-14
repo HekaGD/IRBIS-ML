@@ -74,6 +74,7 @@ Libro científico digital en construcción. Formación universitaria desde los f
 ### Módulo VI · Ingeniería de IA e investigación
 
 - [Clase 54: Arquitectura de ML Systems](modulos/sistemas/clase-54/teoria.md).
+- [Clase 55: Optimización computacional](modulos/sistemas/clase-55/teoria.md).
 
 ## Metodología
 

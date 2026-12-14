@@ -13,6 +13,7 @@
 
 ## Estado
 
-Clase 54 disponible. Clase 55 (Optimización computacional) pendiente. Las demás unidades conservan su planificación.
+Clases 54–55 disponibles. Clase 56 (Despliegue) pendiente. Las demás unidades conservan su planificación.
 
 - [Clase 54: Arquitectura de ML Systems](clase-54/teoria.md)
+- [Clase 55: Optimización computacional](clase-55/teoria.md)

@@ -56,12 +56,13 @@
 | 52. Problemas inversos | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 53. Aplicaciones científicas avanzadas | Disponible | Pendiente de registrar | Pendiente de registrar |
 | 54. Arquitectura de ML Systems | Disponible | Pendiente de registrar | Pendiente de registrar |
+| 55. Optimización computacional | Disponible | Pendiente de registrar | Pendiente de registrar |
 
 No se presume que una clase redactada sea una clase aprobada. Anota tus resultados de manera privada.
 
 ## Próxima clase
 
-Módulo VI, Unidad 31, Clase 55: Optimización computacional. Lectura orientativa: Reddi, volúmenes I y II; verificar secciones exactas.
+Módulo VI, Unidad 32, Clase 56: Despliegue. Lectura orientativa: Reddi, volúmenes I y II, y documentación complementaria; verificar secciones exactas.
 
 ## Cómo retomar el curso
 

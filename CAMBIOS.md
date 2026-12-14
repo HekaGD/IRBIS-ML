@@ -1,5 +1,12 @@
 # Registro de cambios
 
+## Clase 55 — Optimización computacional
+
+- Unidad 31: precisión mixta, CUDA, cuantización, poda, bajo rango, destilación y benchmarking.
+- 21 apartados, 16 ejemplos, seis laboratorios y diez ejercicios. PyTorch opcional; CPU verificada, CUDA opcional no ejecutada.
+- Ocho figuras, evaluación sobre 20 y proyecto adicional.
+- Clases 01–54 preservadas.
+
 ## Clase 54 — Arquitectura de ML Systems
 
 - Unidad 30: ciclo de vida, CPU/GPU, aceleradores, memoria, roofline, pipeline, latencia, escalamiento y energía.

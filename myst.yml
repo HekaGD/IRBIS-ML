@@ -728,6 +728,19 @@ project:
         title: Evaluación
       - file: modulos/sistemas/clase-54/referencias.md
         title: Referencias
+    - file: modulos/sistemas/clase-55/teoria.md
+      title: "Clase 55 · Optimización computacional"
+      children:
+      - file: modulos/sistemas/clase-55/laboratorio.ipynb
+        title: Laboratorio
+      - file: modulos/sistemas/clase-55/ejercicios.ipynb
+        title: Ejercicios
+      - file: modulos/sistemas/clase-55/soluciones.ipynb
+        title: Soluciones
+      - file: modulos/sistemas/clase-55/evaluacion.md
+        title: Evaluación
+      - file: modulos/sistemas/clase-55/referencias.md
+        title: Referencias
   exclude:
   - README.md
   - CAMBIOS.md
